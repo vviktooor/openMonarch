@@ -84,7 +84,7 @@ python3 .github/wr/repo_check.py .
 
 ## Dokumentacja
 
-- [Instrukcja wdrożenia](docs/pl/deployment.md) · [Instrukcja użytkownika](docs/pl/user-guide.md) · [Przewodnik techniczny](docs/pl/technical-guide.md)
+- [Podłączenie sprzętu (UART, SPI)](docs/pl/hardware-setup.md) · [Instrukcja wdrożenia](docs/pl/deployment.md) · [Instrukcja użytkownika](docs/pl/user-guide.md) · [Przewodnik techniczny](docs/pl/technical-guide.md)
 - [Wymagania i decyzje](docs/pl/requirements.md)
 - [Rejestr faktów i hipotez](docs/pl/inventory.md)
 - [Dziennik badań](docs/pl/research-log.md)
@@ -102,7 +102,7 @@ python3 .github/wr/repo_check.py .
 
 ## Licencja
 
-Kod (`tools/`, `.github/`) na [licencji MIT](LICENSE). Dokumentacja i logi na
+Kod (`tools/`, `.github/`) na [licencji MIT](LICENSE). Dokumentacja, logi i zdjęcia na
 [CC BY 4.0](LICENSE-DOCS.md). Projekty innych autorów, do których się odwołujemy, mają własne licencje. Autor: WR.
 
 Masz problem albo pomysł? [Zgłoś issue](../../issues).

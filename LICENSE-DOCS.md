@@ -2,7 +2,7 @@
 
 Copyright (c) 2026 WR
 
-The documentation, research notes, log analyses and raw logs in this repository
+The documentation, research notes, log analyses, raw logs and photos in this repository
 (everything outside `tools/` and `.github/`) are licensed under the
 **Creative Commons Attribution 4.0 International** licence (CC BY 4.0).
 
