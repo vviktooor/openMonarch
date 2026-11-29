@@ -22,6 +22,9 @@ Two separate jobs, **never at the same time**:
 
 ## Before you start
 
+- **Getting the board out of the case:** we followed this video guide to open the enclosure:
+  [WD My Cloud Home disassembly (YouTube)](https://www.youtube.com/watch?v=2s4O0jLNxMQ).
+  Third-party video, not part of this project.
 - Take the disk out and unplug the power supply before connecting anything.
 - The board runs at **3.3 V logic**. 5 V on a data pin can kill the SoC.
 - **Never connect any VCC/5V/3.3V pin of an adapter to the board.** Only GND and data lines.

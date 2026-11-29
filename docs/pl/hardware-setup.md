@@ -22,6 +22,9 @@ Dwie osobne czynności, **nigdy jednocześnie**:
 
 ## Zanim zaczniesz
 
+- **Wyjęcie płyty z obudowy:** obudowę rozebraliśmy według tego filmu:
+  [rozbiórka WD My Cloud Home (YouTube)](https://www.youtube.com/watch?v=2s4O0jLNxMQ).
+  Film zewnętrznego autora, nie jest częścią projektu.
 - Przed podłączaniem czegokolwiek wyjmij dysk i odłącz zasilacz.
 - Płyta pracuje na **logice 3,3 V**. 5 V na linii danych może uszkodzić procesor.
 - **Nigdy nie łącz z płytą pinu VCC/5V/3.3V adaptera.** Tylko GND i linie danych.
