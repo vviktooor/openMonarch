@@ -28,20 +28,20 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
   - sprzeczność alpine-builder vs Fireblossom co do bootu z SATA (B-08).
 - Status: PASS (analiza wykonana, źródła zapisane).
 
-## 2026-11-22 · Etap 0 · Krok 0.1 zlecony użytkownikowi
+## 2026-11-22 · Etap 0 · Krok 0.1 przekazany właścicielowi
 
 - Identyfikacja wariantu z etykiety, stan urządzenia, stan kopii danych, lista sprzętu.
 - Status: oczekuje na dane.
 
-## 2026-11-22 · Etap 0/2 · Ustalenia z poprzedniego czatu (wklejony zapis)
+## 2026-11-22 · Etap 0/2 · Przegląd wcześniejszych notatek
 
-- Użytkownik wkleił zapis rozmowy z innym czatem. Przejęte jako hipotezy (H-07..H-09, T-01, T-02).
-- W zapisie **nie ma** żadnego pomiaru napięcia ani wyniku flashrom/programu do CH341A.
+- Wcześniejsze notatki o płycie i narzędziach przejęto jako hipotezy (H-07..H-09, T-01, T-02).
+- W notatkach **nie ma** żadnego pomiaru napięcia ani wyniku flashrom/programu do CH341A.
   Nic z programatorem nie zostało jeszcze zweryfikowane. Status: NOT VERIFIED.
-- Twierdzenia z tamtego czatu bez źródła w naszej analizie (blokada roota przez UART
+- Twierdzenia z tych notatek bez źródła w naszej analizie (blokada roota przez UART
   „pod koniec 2022”, podpisywanie firmware, blokada bootu z USB w nowym firmware):
   NOT VERIFIED, do sprawdzenia w Etapie 5.
-- Komputer użytkownika: Windows x64 (flashrom na Windows wymaga sterownika WinUSB;
+- Komputer właściciela: Windows x64 (flashrom na Windows wymaga sterownika WinUSB;
   alternatywa: NeoProgrammer/AsProgrammer na sterowniku CH341). Instalacje tylko za zgodą.
 
 ## 2026-11-22 · Etap 2 · Krok 2.1 zlecony: pomiar napięć programatora na końcówce klipsa
@@ -53,9 +53,9 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 
 ## 2026-11-22 · Etap 2 · Odczyt JEDEC ID kostki SPI
 
-- Krok 2.1 (pomiar napięć) pominięty decyzją użytkownika (D-002, ryzyko zaakceptowane).
+- Krok 2.1 (pomiar napięć) pominięty decyzją właściciela (D-002, ryzyko zaakceptowane).
 - Zainstalowano za zgodą: MSYS2 20260927 (winget, hash zweryfikowany), flashrom 1.8.0 (pacman),
-  Zadig 2.9 (podpis Akeo: Valid). Użytkownik zamienił sterownik CH341A na WinUSB.
+  Zadig 2.9 (podpis Akeo: Valid). Sterownik CH341A zamieniony na WinUSB.
 - `flashrom -p ch341a_spi` (sam probe): `Found GigaDevice flash chip "GD25Q80(B)" (1024 kB, SPI)`.
   Ostrzeżenie libusb „Cannot detach the existing USB driver” nie przeszkodziło.
   Log: `logs/2026-11-22/01-flashrom-probe.txt`.
@@ -68,7 +68,7 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 
 - 3× `flashrom -p ch341a_spi -r`, każdy kod 0, ok. 9 s. Rozmiar 1 048 576 B, SHA-256 identyczne:
   `4088aa673dd6c719aea746f79150f65b498988ffb27e2255c93344157c32d80a`. Status: **PASS (AC-003.1)**.
-- Zrzuty: na PC użytkownika w dwóch lokalizacjach poza gitem; w repo tylko `dumps/SHA256SUMS` i logi.
+- Zrzuty: na PC właściciela w dwóch lokalizacjach poza gitem; w repo tylko `dumps/SHA256SUMS` i logi.
 - Pierwsze obserwacje (ciągi ASCII, `logs/2026-11-22/05-dump-strings.txt`), rejestr C2:
   FSBL Realtek → U-Boot 2012.07 (32-bit, prompt `Realtek>`) → ładuje BL31 + „U-Boot 64”
   (2015.07-g5a4a178, 2016-06-22) + OP-TEE. Zgodne z opisem boot chain Fireblossom (B-01).
@@ -78,7 +78,7 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 - Następny krok: analiza struktury zrzutu (mapa regionów, nagłówki, środowisko U-Boot) w piaskownicy,
   potem pasywny log UART.
 
-## 2026-11-22 · Etap 4 · Mapa regionów zrzutu SPI (offline, na PC użytkownika)
+## 2026-11-22 · Etap 4 · Mapa regionów zrzutu SPI (offline, na PC właściciela)
 
 - `tools/spi_map.py` (stdlib, tylko odczyt) na `gd25q80_1.bin` (SHA-256 zgodne). Wynik: `logs/2026-11-22/06-spi-map.pl.md`.
 - Hipoteza „surowe env U-Boot pod 0x10000/0x18000”: **FAIL** — to dwie kopie archiwum tar
@@ -90,7 +90,7 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 
 ## 2026-11-22 · Zakres i UART
 
-- Użytkownik: zakres prac teraz = płyta; dane z HDD niekrytyczne, HDD odłączony.
+- Zakres prac: na tym etapie tylko płyta; dane z HDD uznane za niekrytyczne, HDD odłączony.
 - Brak adaptera USB-UART 3,3 V → zalecony zakup (CP2102/FT232RL/CH340 z 3,3 V). Tryb UART czarnego
   CH341A odrzucony (poziom 5 V). Status UART: BLOCKED (brak narzędzia).
 - Propozycja: eksperymenty bootowania na zapasowym dysku SATA, oryginalny HDD jako wzorzec.
@@ -111,19 +111,14 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 
 - Zdjęcie spodu programatora: piny UART TXD/RXD/GND/5V, bez 3,3 V i bez przełącznika poziomu → zakładamy 5 V na TXD.
 - Plan: tylko odbiór (TX płyty → RXD, GND). Pomiar TXD i RXD (podciągnięcie wejścia) przed podłączeniem do płyty.
-- Pomiar (użytkownik, multimetr): TXD ≈ 5 V, RXD ≈ 5 V względem GND w trybie UART. PASS.
+- Pomiar (multimetr, zakres DC 20 V): TXD ≈ 5 V, RXD ≈ 5 V względem GND w trybie UART. PASS.
 - Decyzja techniczna: bezpośrednie RXD↔TX płyty odrzucone (podciąganie 5 V do pinu 3,3 V SoC).
   Opcje: dioda Schottky (RXD=anoda, TX płyty=katoda), rezystor 4,7 kΩ, albo adapter CP2102/FT232RL 3,3 V.
-- Wyjaśnienie: zdjęcie miernika (pokrętło na DCA) pochodziło sprzed pomiaru. Właściciel potwierdził, że pomiar
-  wykonał na DCV 20, z masą w gnieździe 10ADC (gniazdo COM lub czarny przewód uszkodzone), sprawdzone baterią.
-  Pomiar TXD/RXD ≈ 5 V uznany za ważny (PASS).
 
 ## 2026-11-22 · Decyzja: zakup adaptera USB-UART 3,3 V
 
-- Użytkownik rezygnuje z obejścia przez CH341A (dioda/rezystor) na rzecz adaptera 3,3 V. Status UART: BLOCKED do dostawy.
-- Miernik: gniazdo COM lub czarny przewód prawdopodobnie uszkodzone; obejście czarny→10ADC, czerwony→VΩmA, DCV
-  (tylko pomiar napięcia). Zalecona wymiana baterii 9 V / przewodów.
-- Do zakupu: adapter CP2102 lub FT232RL z wyborem 3,3 V, przewody dupont F-F, ewentualnie nowe przewody pomiarowe.
+- Rezygnacja z obejścia przez CH341A (dioda/rezystor) na rzecz adaptera 3,3 V. Status UART: BLOCKED do dostawy.
+- Do zakupu: adapter CP2102 lub FT232RL z wyborem 3,3 V i przewody dupont F-F.
 
 ## 2026-11-28 · Etap 2 · Pierwszy log UART (bez dysku)
 

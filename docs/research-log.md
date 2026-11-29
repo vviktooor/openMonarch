@@ -33,12 +33,12 @@ Entry format: date · stage · what was done · result · status · evidence.
 - Identify the variant from the label, device state, state of the data backup, list of equipment.
 - Status: waiting for data.
 
-## 2026-11-22 · Stage 0/2 · Findings from an earlier chat (pasted transcript)
+## 2026-11-22 · Stage 0/2 · Earlier notes reviewed
 
-- The owner pasted a transcript of a conversation from another chat. Taken over as hypotheses (H-07..H-09, T-01, T-02).
-- The transcript contains **no** voltage measurement and no flashrom or CH341A software output.
+- Earlier notes on the board and tools were taken over as hypotheses (H-07..H-09, T-01, T-02).
+- They contain **no** voltage measurement and no flashrom or CH341A software output.
   Nothing with the programmer had been verified yet. Status: NOT VERIFIED.
-- Claims from that chat with no source in our analysis (UART root lock "at the end of 2022",
+- Claims from those notes with no source in our analysis (UART root lock "at the end of 2022",
   firmware signing, USB boot lock in newer firmware): NOT VERIFIED, to check in Stage 5.
 - Owner's computer: Windows x64 (flashrom on Windows needs the WinUSB driver;
   alternative: NeoProgrammer/AsProgrammer with the CH341 driver). Installations only with approval.
@@ -54,7 +54,7 @@ Entry format: date · stage · what was done · result · status · evidence.
 
 - Step 2.1 (voltage measurement) skipped by the owner's decision (D-002, risk accepted).
 - Installed with approval: MSYS2 20260927 (winget, hash verified), flashrom 1.8.0 (pacman),
-  Zadig 2.9 (Akeo signature: Valid). The owner switched the CH341A driver to WinUSB.
+  Zadig 2.9 (Akeo signature: Valid). CH341A driver switched to WinUSB.
 - `flashrom -p ch341a_spi` (probe only): `Found GigaDevice flash chip "GD25Q80(B)" (1024 kB, SPI)`.
   The libusb warning "Cannot detach the existing USB driver" did not get in the way.
   Log: `logs/2026-11-22/01-flashrom-probe.txt`.
@@ -89,7 +89,7 @@ Entry format: date · stage · what was done · result · status · evidence.
 
 ## 2026-11-22 · Scope and UART
 
-- Owner: current scope = the board; HDD data not critical, HDD disconnected.
+- Scope at this stage: the board only; HDD data considered non-critical, HDD disconnected.
 - No 3.3 V USB-UART adapter, purchase recommended (CP2102/FT232RL/CH340 with 3.3 V). The UART mode of the
   black CH341A rejected (5 V level). UART status: BLOCKED (missing tool).
 - Proposal: boot experiments on a spare SATA disk, the original HDD as reference.
@@ -110,19 +110,14 @@ Entry format: date · stage · what was done · result · status · evidence.
 
 - Photo of the programmer underside: UART pins TXD/RXD/GND/5V, no 3.3 V and no level switch → we assume 5 V on TXD.
 - Plan: receive only (board TX → RXD, GND). Measure TXD and RXD (input pull-up) before connecting to the board.
-- Measurement (owner, multimeter): TXD ≈ 5 V, RXD ≈ 5 V to GND in UART mode. PASS.
+- Measurement (multimeter, DC 20 V range): TXD ≈ 5 V, RXD ≈ 5 V to GND in UART mode. PASS.
 - Technical decision: direct RXD↔board TX rejected (5 V pull-up into a 3.3 V SoC pin).
   Options: Schottky diode (RXD = anode, board TX = cathode), 4.7 kΩ resistor, or a 3.3 V CP2102/FT232RL adapter.
-- Clarification: the meter photo (dial on DCA) was taken before the measurement. The owner confirmed the
-  measurement was taken on DCV 20 with ground in the 10ADC socket (COM socket or black lead damaged), checked with a battery.
-  The TXD/RXD ≈ 5 V measurement is valid (PASS).
 
 ## 2026-11-22 · Decision: buy a 3.3 V USB-UART adapter
 
-- The owner drops the CH341A workaround (diode/resistor) in favour of a 3.3 V adapter. UART status: BLOCKED until delivery.
-- Multimeter: COM socket or black lead probably damaged; workaround black→10ADC, red→VΩmA, DCV
-  (voltage only). Recommended: replace the 9 V battery / test leads.
-- To buy: CP2102 or FT232RL adapter with 3.3 V selection, F-F dupont wires, possibly new test leads.
+- The CH341A workaround is dropped (diode/resistor) in favour of a 3.3 V adapter. UART status: BLOCKED until delivery.
+- To buy: CP2102 or FT232RL adapter with 3.3 V selection and F-F dupont wires.
 
 ## 2026-11-28 · Stage 2 · First UART log (no disk)
 

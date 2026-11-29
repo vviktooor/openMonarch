@@ -18,3 +18,6 @@ CLAUDE.local.md
 
 .env
 __pycache__/
+
+# Local quality reports (wr.py verify output)
+reports/
