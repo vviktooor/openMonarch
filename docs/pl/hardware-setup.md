@@ -38,9 +38,9 @@ Pracuj powoli plastikowymi narzędziami; zatrzaski łatwo pękają. Przed dotyka
 ## Konsola UART z adapterem USB TO TTL
 
 1. **Przełącznik napięcia:** na górnej krawędzi adaptera jest przełącznik opisany `5V | 3V3` (etykieta VCC).
-   Ustaw go na **3V3**. Na naszym adapterze to górna pozycja; przed podłączeniem sprawdź nadruk.
-2. **Przewód na adapterze:** wepnij przewód w rząd pinów opisany **RXD, TXD, GND, VCC**, nie w rząd RTS, CTS, GND, 5V.
-   Używamy tylko RXD, TXD i GND.
+   Ustaw go na **3V3** i przed podłączeniem sprawdź nadruk.
+2. **Przewody na adapterze:** przewód adaptera ma dwie linie żył. Używamy **górnej linii**, tej od
+   **RXD, TXD, GND, VCC**, nie dolnej (RTS, CTS, GND, 5V). Do płyty idą tylko RXD, TXD i GND.
 3. **Przewód na płycie (J2, numer 7 na zdjęciu):** RX i TX na krzyż:
 
    | Adapter | Płyta J2 |

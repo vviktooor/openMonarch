@@ -38,9 +38,9 @@ Work slowly with plastic tools; the clips break easily. Take the disk out before
 ## UART console with the USB TO TTL adapter
 
 1. **Voltage selector:** on the top edge of the adapter there is a selector marked `5V | 3V3` (label VCC).
-   Set it to **3V3**. On our adapter that is the upper position; double-check the printed label before you plug it in.
-2. **Lead on the adapter:** plug the lead into the pin row marked **RXD, TXD, GND, VCC**, not into the row marked
-   RTS, CTS, GND, 5V. Only RXD, TXD and GND are used.
+   Set it to **3V3** and double-check the printed label before you plug it in.
+2. **Wires on the adapter:** the adapter's lead has two lines of wires. Use the **upper line**, the one for
+   **RXD, TXD, GND, VCC**, not the lower line (RTS, CTS, GND, 5V). Only RXD, TXD and GND go to the board.
 3. **Lead on the board (J2, number 7 in the photo):** cross RX and TX:
 
    | Adapter | Board J2 |
