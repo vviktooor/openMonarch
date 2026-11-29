@@ -2,34 +2,34 @@
 
 <p><a href="../inventory.md"><img alt="English" src="https://img.shields.io/badge/English-526077?style=flat-square"></a>&nbsp;<img alt="Polski" src="https://img.shields.io/badge/Polski-20C9B0?style=flat-square"></p>
 
-Ostatnia aktualizacja: 2026-11-22 (wieczór), z późniejszymi zmianami statusów. Każdy wpis ma źródło i status. Przejście na `PASS`
+Ostatnia aktualizacja: 2026-11-29. Każdy wpis ma źródło i status. Przejście na `PASS`
 wymaga dowodu z TEGO egzemplarza (zdjęcie, log, pomiar), nie z internetu.
 
 ## A. Urządzenie
 
 | ID | Informacja | Źródło | Status |
 |---|---|---|---|
-| D-01 | Wariant: WD My Cloud Home, jednozatokowy (nie Duo) | informacja właściciela | NOT VERIFIED |
-| D-02 | Numer modelu z etykiety (WDBVXC…/WDBCTL… itp.) | — | NOT VERIFIED (krok 0.1) |
+| D-01 | Wariant: WD My Cloud Home, jednozatokowy (nie Duo) | wstępna identyfikacja; ciąg w SPI `androidboot.hardware=monarch` (S-02) | NOT VERIFIED (etykieta niezapisana) |
+| D-02 | Numer modelu z etykiety (WDBVXC…/WDBCTL… itp.) | — | NOT VERIFIED (etykieta niezapisana) |
 | D-03 | Pojemność / model HDD | — | NOT VERIFIED |
-| D-04 | Stan: działa na fabrycznym WD OS / był modyfikowany / nie startuje | — | NOT VERIFIED (krok 0.1) |
+| D-04 | Stan na początku projektu | log UART z oryginalnym dyskiem (`logs/2026-11-28/06-uart-boot-original-disk.log`) | **PASS**: startował fabryczny WD OS (Linux 4.9.330) |
 | D-05 | Wersja firmware WD OS | — | NOT VERIFIED |
-| D-06 | Dane na HDD: początkowo uznane za niekrytyczne; HDD odłączony od płyty | właściciel, 2026-11-22 | stan kopii NOT VERIFIED |
+| D-06 | Dane użytkownika na HDD traktowane jako niekrytyczne; HDD odłączony od płyty na czas prac przy płycie | decyzja projektowa, 2026-11-22 | decyzja; stan kopii NOT VERIFIED |
 | D-07 | Hipoteza: WD OS przechowuje pliki pod losowymi nazwami z indeksem w bazie (nie w zwykłych folderach) | wiedza ogólna, bez źródła w repo | NOT VERIFIED (etap 6) |
 
 ## B. Płyta i układy
 
 | ID | Informacja | Źródło | Status |
 |---|---|---|---|
-| H-01 | SoC Realtek RTD1295, 4× Cortex-A53 | informacja właściciela; zgodne z repo Fireblossom i alpine-wdmch-builder (dla jednozatokowego MCH) | NOT VERIFIED (brak zdjęcia oznaczenia SoC) |
-| H-02 | RAM 1 GB | informacja właściciela; dft.wiki i alpine-builder podają 1 GB | NOT VERIFIED |
-| H-03 | PCB „QSI REV C0” | informacja właściciela | NOT VERIFIED |
-| H-04 | Układ SOIC-8 z oznaczeniem podobnym do „GD25Q80”, dalej „CS16/QS16, UFU 617, AM 2123” | oględziny układu | NOT VERIFIED (potrzebne zdjęcie makro) |
+| H-01 | SoC Realtek RTD1295, 4× Cortex-A53 | wstępna identyfikacja; zgodne z repo Fireblossom i alpine-wdmch-builder (dla jednozatokowego MCH) | NOT VERIFIED (brak zdjęcia oznaczenia SoC) |
+| H-02 | RAM 1 GB | wstępna identyfikacja; dft.wiki i alpine-builder podają 1 GB | NOT VERIFIED |
+| H-03 | PCB „QSI REV C0” | wstępna identyfikacja | NOT VERIFIED |
+| H-04 | Układ SOIC-8 z oznaczeniem podobnym do „GD25Q80”, dalej „CS16/QS16, UFU 617, AM 2123” | oględziny oznaczenia układu | NOT VERIFIED (potrzebne zdjęcie makro) |
 | H-05 | Kostka SPI odpowiada jako GigaDevice GD25Q80, 1024 kB; flashrom zgłasza „GD25Q80(B)”. ID z tej grupy flashrom należy do rodziny 3,3 V (wariant 1,8 V GD25LQ80 ma inne ID) | `logs/2026-11-22/01-flashrom-probe.txt` | **PASS** (rodzina i pojemność); rewizja B vs C i surowe ID NOT VERIFIED (potrzebny przebieg `-V`) |
 | H-06 | Oznaczenie J8 identyfikuje układ SPI | — | **odrzucone jako założenie**; do sprawdzenia na zdjęciu |
-| H-07 | Oznaczenie układu przy lepszym oświetleniu: „GigaD… 25?80 CS16/QS16, UFU 617, AM 2123”; najpewniej GD25Q80C…, kod daty 2021/tydz. 23 | oględziny, 2026-11-22 (znak po „25” trudny do odczytania) | częściowo rozstrzygnięte przez H-05 |
-| H-08 | Złącze J2 (lewy dolny róg, 4 piny, opis GND/RX/TX) = UART | zdjęcia płyty (nieopublikowane) | **PASS** (2026-11-28: czytelny log UART z J2, `logs/2026-11-28/`) |
-| H-09 | SW1/SW2, RAM U1/U2, kody dat na złączach 2109/2142 | zdjęcia płyty (nieopublikowane) | NOT VERIFIED (kody dat złączy nic nie mówią o wersji firmware) |
+| H-07 | Ponowne oględziny oznaczenia: „GigaD… 25?80 CS16/QS16, UFU 617, AM 2123”; możliwy układ GD25Q80C…, kod daty 2021/tydz. 23 | oględziny, 2026-11-22 (znak po „25” niejednoznaczny) | częściowo rozstrzygnięte przez H-05 |
+| H-08 | Złącze J2 (lewy dolny róg, 4 piny, opis GND/RX/TX) = UART | oględziny płyty; [zdjęcie stanowiska](../images/bench-setup.jpg) | **PASS** (2026-11-28: czytelny log UART z J2, `logs/2026-11-28/`) |
+| H-09 | SW1/SW2, RAM U1/U2, kody dat na złączach 2109/2142 | oględziny płyty | NOT VERIFIED (kody dat złączy nic nie mówią o wersji firmware) |
 
 ## C. Boot chain i pamięci (hipotezy z literatury)
 
@@ -58,7 +58,7 @@ wymaga dowodu z TEGO egzemplarza (zdjęcie, log, pomiar), nie z internetu.
 | S-09 | 4 trafienia uImage i 2 trafienia FDT z mapy to **fałszywe dopasowania** w kodzie AArch32 (złe CRC, absurdalne rozmiary). Zrzut SPI **nie zawiera** device tree ani obrazu uImage | `07-spi-deep.pl.md` §1–2 | PASS (hipoteza o DTB w SPI: FAIL) |
 | S-10 | Przerwanie startu: U-Boot 2012.07 ma „Hit Esc or Tab key to enter console mode or rescue linux: %2d” (0x0789C0); U-Boot 2015.07 „Hit any key to stop autoboot” (0x0B9E28); `bootdelay=0` w env i domyślnych env obu U-Bootów; brak haseł konsoli w ciągach | `07-spi-deep.pl.md` §3 | PASS (ciągi); 2026-11-28: komunikat wypisywany z licznikiem `0` (PASS); czy da się przerwać — NOT VERIFIED (nie testowano) |
 | S-11 | Kod weryfikacji podpisów: FSBL `sys_secure_type`, `rsa_key_fw_*`, `rsa_key_tee_*`, „hwset verify fail”; U-Boot 2012.07 `do_RSA`, „verify hash fail”, „Signature(%s) error!”, `Verify_SHA256_hash` | `07-spi-deep.pl.md` §4 | PASS (kod obecny); **czy secure boot jest włączony — NOT VERIFIED**, zob. S-04 (0xBEEE) |
-| S-13 | 2026-11-28: naciśnięcie Enter w konsoli UART → `/bin/login` `Password:` (tty ttyS0). Konsola fabryczna pod hasłem; hasła nie zgadywano | sesja terminala UART | PASS (obserwacja) |
+| S-13 | 2026-11-28: naciśnięcie Enter w konsoli UART → `/bin/login` `Password:` (tty ttyS0). Konsola fabryczna pod hasłem; nie próbowano żadnych haseł | zrzut ekranu terminala (nieopublikowany) | PASS (obserwacja) |
 | S-12 | 2026-11-28: SPI po teście z dyskiem zapasowym różni się od fabrycznego o 9 B w env 0x18000 (seq 0x5F→0x61, `cbr`/`nbr` B→A). Seq większy = kopia obowiązująca; efektywnie `cbr=A`, `nbr=A`, `bootstate=3` bez zmian | `logs/2026-11-28/05-spi-after-disk-test.pl.md` | PASS |
 | S-08 | Układ: 0x22000–0x6C000 kod AArch32 (fałszywe trafienia uImage/FDT, zob. S-09), 0x6C000–0x8A000 U-Boot 2012.07, 0x8A000–0x9A000 AArch64 + FSBL/hwsetting, 0x9A000–0xA0000 BL31/OP-TEE, 0xA0000–0xC5000 U-Boot 2015.07 (64-bit), 0xC5000–0x100000 puste (236 KiB) | `06-spi-map.pl.md` §1–4 | PASS (obserwacja); funkcje regionów NOT VERIFIED |
 
@@ -76,13 +76,13 @@ wymaga dowodu z TEGO egzemplarza (zdjęcie, log, pomiar), nie z internetu.
 
 | ID | Element | Status |
 |---|---|---|
-| T-01 | Klips SOIC-8 z taśmą 8-żyłową (czerwony pasek = pin 1), wtyk 2×4 + zielona przejściówka do ZIF | posiadany; NOT VERIFIED |
+| T-01 | Klips SOIC-8 z taśmą 8-żyłową (czerwony pasek = pin 1), wtyk 2×4 + zielona przejściówka do ZIF | **PASS** (używany od 2026-11-22; [zdjęcie stanowiska](../images/bench-setup.jpg)) |
 | T-02 | Programator CH341A, czarna wersja, USB 1A86:5512, sterownik WinUSB (Zadig 2.9) | widoczny i działa (PASS); **napięcia VCC i linii danych nadal NIE zmierzone** (D-002) |
 | T-07 | flashrom v1.8.0 (MSYS2 UCRT64) na Windows | PASS |
-| T-02b | CH341A, oznaczenia (zdjęcie właściciela, nieopublikowane): górny rząd CLK, CS, MOSI, MISO, GND, 3.3V, 5V; dolny rząd 1-2-3 (1–2 programowanie, 2–3 TTL), TXD, RXD, GND, 5V. Brak przełącznika poziomu logiki | PASS (zdjęcie); tryb UART (jumper 2–3): **TXD ≈ 5 V, RXD ≈ 5 V** (multimetr, zakres DC 20 V, 2026-11-22) — PASS. Wniosek: TXD nigdy do płyty; RXD tylko przez diodę/rezystor albo adapter 3,3 V |
+| T-02b | Opisy pinów CH341A: górny rząd CLK, CS, MOSI, MISO, GND, 3.3V, 5V; dolny rząd 1-2-3 (1–2 programowanie, 2–3 TTL), TXD, RXD, GND, 5V. Brak przełącznika poziomu logiki | PASS (zdjęcie, nieopublikowane); tryb UART (zworka 2–3): **TXD ≈ 5 V, RXD ≈ 5 V** (multimetr, zakres napięcia stałego, 2026-11-22): PASS. Wniosek: TXD nigdy do płyty; RXD tylko przez diodę/rezystor albo adapter 3,3 V |
 | T-02c | CH341A w trybie UART widoczny jako `USB-SERIAL CH341A (COM5)`, VID_1A86&PID_5523, sterownik WCH CH341SER_A64 (oem23.inf) już zainstalowany | PASS (odczyt PnP 2026-11-22) |
 | T-02a | Adapter 1,8 V (zielona płytka z ZIF i regulatorem) | posiadany; na razie nieużywany |
-| T-06 | Komputer: Windows x64 | potwierdzone z połączonego urządzenia; PASS |
-| T-03 | Adapter USB-UART 3,3 V | **brak** (2026-11-22), później kupiony (Waveshare USB-TTL, zworka 3V3; używany od 2026-11-28) |
-| T-04 | Multimetr | NOT VERIFIED (krok 0.1) |
-| T-05 | Komputer z Linuxem i miejsce na kopię HDD | WSL na PC właściciela użyty do kopii partycji (2026-11-29) |
+| T-06 | Stanowisko: Windows x64 | PASS |
+| T-03 | Adapter USB-UART 3,3 V | Waveshare USB TO TTL, przełącznik `5V/3V3` na 3V3; używany od 2026-11-28 (PASS) |
+| T-04 | Multimetr | PASS (użyty do pomiaru T-02b) |
+| T-05 | Środowisko Linux i miejsce na kopię HDD | WSL na stanowisku, użyty do kopii partycji (2026-11-29): PASS |

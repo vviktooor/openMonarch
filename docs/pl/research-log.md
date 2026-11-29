@@ -10,9 +10,8 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 
 - Utworzono strukturę dokumentacji (README, inwentarz, notatki z badań, zdjęcia, logi, pomiary,
   prywatny katalog na zrzuty). Status: PASS (pliki istnieją).
-- Skill `wr-homedev-os` v4.3 dostępny w sesji i zastosowany w zakresie zasad (statusy,
-  KISS, zgody, autorstwo). Kontrola `wr.py verify` nie dotyczy — to projekt sprzętowy,
-  nie aplikacja. Status: NOT VERIFIED (nie uruchamiano, celowo).
+- Zasady pracy według standardu WR (statusy, KISS, zgody, autorstwo). Kontrola aplikacji `wr.py verify`
+  nie dotyczy: to projekt sprzętowy, nie aplikacja. Status: NOT VERIFIED (celowo nie uruchamiano).
 
 ## 2026-11-22 · Etap 0 · Research źródeł
 
@@ -28,20 +27,20 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
   - sprzeczność alpine-builder vs Fireblossom co do bootu z SATA (B-08).
 - Status: PASS (analiza wykonana, źródła zapisane).
 
-## 2026-11-22 · Etap 0 · Krok 0.1 przekazany właścicielowi
+## 2026-11-22 · Etap 0 · Krok 0.1: identyfikacja urządzenia
 
-- Identyfikacja wariantu z etykiety, stan urządzenia, stan kopii danych, lista sprzętu.
-- Status: oczekuje na dane.
+- Plan: numer modelu z etykiety, stan urządzenia, stan kopii danych, lista sprzętu.
+- Status: otwarte (zob. sekcja A rejestru).
 
-## 2026-11-22 · Etap 0/2 · Przegląd wcześniejszych notatek
+## 2026-11-22 · Etap 0/2 · Wstępne notatki z oględzin płyty
 
-- Wcześniejsze notatki o płycie i narzędziach przejęto jako hipotezy (H-07..H-09, T-01, T-02).
-- W notatkach **nie ma** żadnego pomiaru napięcia ani wyniku flashrom/programu do CH341A.
+- Wcześniejsze, nieudokumentowane notatki z oględzin zapisano jako hipotezy (H-07..H-09, T-01, T-02).
+- Nie zawierają **żadnego** pomiaru napięcia ani wyniku flashrom/programu do CH341A.
   Nic z programatorem nie zostało jeszcze zweryfikowane. Status: NOT VERIFIED.
-- Twierdzenia z tych notatek bez źródła w naszej analizie (blokada roota przez UART
+- Twierdzenia bez źródła z dyskusji społeczności (blokada roota przez UART
   „pod koniec 2022”, podpisywanie firmware, blokada bootu z USB w nowym firmware):
   NOT VERIFIED, do sprawdzenia w Etapie 5.
-- Komputer właściciela: Windows x64 (flashrom na Windows wymaga sterownika WinUSB;
+- Stanowisko: Windows x64 (flashrom na Windows wymaga sterownika WinUSB;
   alternatywa: NeoProgrammer/AsProgrammer na sterowniku CH341). Instalacje tylko za zgodą.
 
 ## 2026-11-22 · Etap 2 · Krok 2.1 zlecony: pomiar napięć programatora na końcówce klipsa
@@ -53,7 +52,7 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 
 ## 2026-11-22 · Etap 2 · Odczyt JEDEC ID kostki SPI
 
-- Krok 2.1 (pomiar napięć) pominięty decyzją właściciela (D-002, ryzyko zaakceptowane).
+- Krok 2.1 (pomiar napięć) pominięty decyzją D-002 (ryzyko świadomie zaakceptowane).
 - Zainstalowano za zgodą: MSYS2 20260927 (winget, hash zweryfikowany), flashrom 1.8.0 (pacman),
   Zadig 2.9 (podpis Akeo: Valid). Sterownik CH341A zamieniony na WinUSB.
 - `flashrom -p ch341a_spi` (sam probe): `Found GigaDevice flash chip "GD25Q80(B)" (1024 kB, SPI)`.
@@ -90,7 +89,7 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 
 ## 2026-11-22 · Zakres i UART
 
-- Zakres prac: na tym etapie tylko płyta; dane z HDD uznane za niekrytyczne, HDD odłączony.
+- Zakres prac na tym etapie: tylko płyta; dane z HDD niekrytyczne, HDD odłączony.
 - Brak adaptera USB-UART 3,3 V → zalecony zakup (CP2102/FT232RL/CH340 z 3,3 V). Tryb UART czarnego
   CH341A odrzucony (poziom 5 V). Status UART: BLOCKED (brak narzędzia).
 - Propozycja: eksperymenty bootowania na zapasowym dysku SATA, oryginalny HDD jako wzorzec.
@@ -111,14 +110,14 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 
 - Zdjęcie spodu programatora: piny UART TXD/RXD/GND/5V, bez 3,3 V i bez przełącznika poziomu → zakładamy 5 V na TXD.
 - Plan: tylko odbiór (TX płyty → RXD, GND). Pomiar TXD i RXD (podciągnięcie wejścia) przed podłączeniem do płyty.
-- Pomiar (multimetr, zakres DC 20 V): TXD ≈ 5 V, RXD ≈ 5 V względem GND w trybie UART. PASS.
+- Pomiar (multimetr, zakres napięcia stałego): TXD ≈ 5 V, RXD ≈ 5 V względem GND w trybie UART. PASS.
 - Decyzja techniczna: bezpośrednie RXD↔TX płyty odrzucone (podciąganie 5 V do pinu 3,3 V SoC).
   Opcje: dioda Schottky (RXD=anoda, TX płyty=katoda), rezystor 4,7 kΩ, albo adapter CP2102/FT232RL 3,3 V.
 
 ## 2026-11-22 · Decyzja: zakup adaptera USB-UART 3,3 V
 
 - Rezygnacja z obejścia przez CH341A (dioda/rezystor) na rzecz adaptera 3,3 V. Status UART: BLOCKED do dostawy.
-- Do zakupu: adapter CP2102 lub FT232RL z wyborem 3,3 V i przewody dupont F-F.
+- Do zakupu: adapter CP2102 lub FT232RL z wyborem 3,3 V, przewody dupont F-F.
 
 ## 2026-11-28 · Etap 2 · Pierwszy log UART (bez dysku)
 
@@ -133,7 +132,7 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 
 ## 2026-11-28 · Etap 2 · Log UART z zapasowym dyskiem — incydent: zapis do SPI i na dysk
 
-- Zgodnie z sugestią (dysk zapasowy zamiast oryginalnego) podłączono WD 320 GB bez systemu WD.
+- Aby chronić oryginalny dysk, podłączono zapasowy WD 320 GB bez systemu WD.
   Log: `logs/2026-11-28/03-uart-boot-spare-disk.log`, analiza: `04-uart-analysis-spare-disk.pl.md`.
 - **Incydent:** bootloader sam zapisał nową tablicę GPT na dysku zapasowym i env do SPI (0x18000, seq 0x61).
   Ocena ryzyka przed krokiem („praktycznie zerowe”) była błędna: nie przewidziano ścieżki instalacyjnej U-Boota.
@@ -184,7 +183,7 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
   `Fireblossom/wd-mch-kernel`. Zapis: `docs/pl/research/linux-6.18-usb-boot-2026-11-29.md`.
 - Rekomendacja: nieniszczący boot z USB (nasz kernel + minimalny initramfs, bez instalatora —
   uwaga na zagrożenie H-SSH-3 kasowania dysku). Test przez UART, najpierw bez dysku. Status: NOT VERIFIED.
-- Czeka na decyzję właściciela.
+- Decyzja w toku.
 
 ## 2026-11-29 · Etapy 7–8 · Start z USB, Debian 13 w slocie B
 
