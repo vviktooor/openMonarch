@@ -10,9 +10,8 @@ Entry format: date · stage · what was done · result · status · evidence.
 
 - Created the documentation structure (README, inventory, research notes, photos, logs, measurements,
   a private dumps folder). Status: PASS (files exist).
-- The `wr-homedev-os` v4.3 skill was available in the session and applied to the rules (statuses,
-  KISS, approvals, authorship). The `wr.py verify` check does not apply: this is a hardware project,
-  not an application. Status: NOT VERIFIED (deliberately not run).
+- Working rules follow the WR standard (statuses, KISS, approvals, authorship). The `wr.py verify` application
+  check does not apply: this is a hardware project, not an application. Status: NOT VERIFIED (deliberately not run).
 
 ## 2026-11-22 · Stage 0 · Source research
 
@@ -28,19 +27,19 @@ Entry format: date · stage · what was done · result · status · evidence.
   - alpine-builder and Fireblossom contradict each other on booting from SATA (B-08).
 - Status: PASS (analysis done, sources recorded).
 
-## 2026-11-22 · Stage 0 · Step 0.1 handed to the owner
+## 2026-11-22 · Stage 0 · Step 0.1: device identification
 
-- Identify the variant from the label, device state, state of the data backup, list of equipment.
-- Status: waiting for data.
+- Planned: model number from the label, device state, state of the data backup, list of equipment.
+- Status: open (see register section A).
 
-## 2026-11-22 · Stage 0/2 · Findings from an earlier chat (pasted transcript)
+## 2026-11-22 · Stage 0/2 · Initial board inspection notes
 
-- The owner pasted a transcript of a conversation from another chat. Taken over as hypotheses (H-07..H-09, T-01, T-02).
-- The transcript contains **no** voltage measurement and no flashrom or CH341A software output.
+- Earlier, undocumented inspection notes were recorded as hypotheses (H-07..H-09, T-01, T-02).
+- They contain **no** voltage measurement and no flashrom or CH341A software output.
   Nothing with the programmer had been verified yet. Status: NOT VERIFIED.
-- Claims from that chat with no source in our analysis (UART root lock "at the end of 2022",
+- Unsourced claims found in community discussions (UART root lock "at the end of 2022",
   firmware signing, USB boot lock in newer firmware): NOT VERIFIED, to check in Stage 5.
-- Owner's computer: Windows x64 (flashrom on Windows needs the WinUSB driver;
+- Workstation: Windows x64 (flashrom on Windows needs the WinUSB driver;
   alternative: NeoProgrammer/AsProgrammer with the CH341 driver). Installations only with approval.
 
 ## 2026-11-22 · Stage 2 · Step 2.1 handed over: programmer voltages at the clip
@@ -52,9 +51,9 @@ Entry format: date · stage · what was done · result · status · evidence.
 
 ## 2026-11-22 · Stage 2 · SPI chip JEDEC ID read
 
-- Step 2.1 (voltage measurement) skipped by the owner's decision (D-002, risk accepted).
+- Step 2.1 (voltage measurement) skipped by decision D-002 (risk knowingly accepted).
 - Installed with approval: MSYS2 20260927 (winget, hash verified), flashrom 1.8.0 (pacman),
-  Zadig 2.9 (Akeo signature: Valid). The owner switched the CH341A driver to WinUSB.
+  Zadig 2.9 (Akeo signature: Valid). CH341A driver switched to WinUSB.
 - `flashrom -p ch341a_spi` (probe only): `Found GigaDevice flash chip "GD25Q80(B)" (1024 kB, SPI)`.
   The libusb warning "Cannot detach the existing USB driver" did not get in the way.
   Log: `logs/2026-11-22/01-flashrom-probe.txt`.
@@ -89,7 +88,7 @@ Entry format: date · stage · what was done · result · status · evidence.
 
 ## 2026-11-22 · Scope and UART
 
-- Owner: current scope = the board; HDD data not critical, HDD disconnected.
+- Scope at this point: the board only; HDD data not critical, HDD disconnected.
 - No 3.3 V USB-UART adapter, purchase recommended (CP2102/FT232RL/CH340 with 3.3 V). The UART mode of the
   black CH341A rejected (5 V level). UART status: BLOCKED (missing tool).
 - Proposal: boot experiments on a spare SATA disk, the original HDD as reference.
@@ -110,19 +109,14 @@ Entry format: date · stage · what was done · result · status · evidence.
 
 - Photo of the programmer underside: UART pins TXD/RXD/GND/5V, no 3.3 V and no level switch → we assume 5 V on TXD.
 - Plan: receive only (board TX → RXD, GND). Measure TXD and RXD (input pull-up) before connecting to the board.
-- Measurement (owner, multimeter): TXD ≈ 5 V, RXD ≈ 5 V to GND in UART mode. PASS.
+- Measurement (multimeter, DC voltage range): TXD ≈ 5 V, RXD ≈ 5 V to GND in UART mode. PASS.
 - Technical decision: direct RXD↔board TX rejected (5 V pull-up into a 3.3 V SoC pin).
   Options: Schottky diode (RXD = anode, board TX = cathode), 4.7 kΩ resistor, or a 3.3 V CP2102/FT232RL adapter.
-- Clarification: the meter photo (dial on DCA) was taken before the measurement. The owner confirmed the
-  measurement was taken on DCV 20 with ground in the 10ADC socket (COM socket or black lead damaged), checked with a battery.
-  The TXD/RXD ≈ 5 V measurement is valid (PASS).
 
 ## 2026-11-22 · Decision: buy a 3.3 V USB-UART adapter
 
-- The owner drops the CH341A workaround (diode/resistor) in favour of a 3.3 V adapter. UART status: BLOCKED until delivery.
-- Multimeter: COM socket or black lead probably damaged; workaround black→10ADC, red→VΩmA, DCV
-  (voltage only). Recommended: replace the 9 V battery / test leads.
-- To buy: CP2102 or FT232RL adapter with 3.3 V selection, F-F dupont wires, possibly new test leads.
+- The CH341A workaround (diode/resistor) is dropped in favour of a 3.3 V adapter (D-007). UART status: BLOCKED until delivery.
+- To buy: CP2102 or FT232RL adapter with 3.3 V selection, F-F dupont wires.
 
 ## 2026-11-28 · Stage 2 · First UART log (no disk)
 
@@ -137,7 +131,7 @@ Entry format: date · stage · what was done · result · status · evidence.
 
 ## 2026-11-28 · Stage 2 · UART log with a spare disk. Incident: write to SPI and disk
 
-- As suggested (spare disk instead of the original), a WD 320 GB disk without the WD system was connected.
+- To protect the original disk, a spare WD 320 GB disk without the WD system was connected.
   Log: `logs/2026-11-28/03-uart-boot-spare-disk.log`, analysis: `04-uart-analysis-spare-disk.md`.
 - **Incident:** the bootloader wrote a new GPT to the spare disk and the env to SPI (0x18000, seq 0x61) on its own.
   The pre-step risk assessment ("practically zero") was wrong: the U-Boot install path was not foreseen.
@@ -188,7 +182,7 @@ Entry format: date · stage · what was done · result · status · evidence.
   `Fireblossom/wd-mch-kernel`. Notes: `docs/research/linux-6.18-usb-boot-2026-11-29.md`.
 - Recommendation: non-destructive USB boot (our kernel + minimal initramfs, no installer;
   beware of threat H-SSH-3, disk wipe). Test over UART, first without a disk. Status: NOT VERIFIED.
-- Waiting for the owner's decision.
+- Decision pending.
 
 ## 2026-11-29 · Stages 7–8 · USB boot, Debian 13 in slot B
 

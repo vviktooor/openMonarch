@@ -45,7 +45,7 @@ dropbear), bez żadnego kroku instalacyjnego. To warunek bezbłędności drogi n
 
 - Dokładny, zweryfikowany wyzwalacz boot z USB dla single-bay (RESET vs brak factory vs przycisk).
 - Czy boot rescue na pewno nie pisze nic na dysk/SPI (twierdzenie autora, do zweryfikowania pomiarem).
-- Gdzie budujemy kernel (kontener chmurowy z cross-toolchainem aarch64, czy WSL użytkownika).
+- Gdzie budujemy kernel (kontener chmurowy z cross-toolchainem aarch64, czy WSL właściciela).
 - Czy jest gotowy obraz rescue (uniknięcie kompilacji od zera) — na razie nie znaleziono.
 
 ## Źródła
