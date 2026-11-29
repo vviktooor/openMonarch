@@ -1,0 +1,12 @@
+{
+  "$comment": "Research project: the only automated check keeps memory dumps out of git.",
+  "checks": [
+    {
+      "id": "no-dumps-in-git",
+      "cmd": [
+        "python3",
+        "tools/check_no_dumps.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.28 17:27:16 =~=~=~=~=~=~=~=~=~=~=~=
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+AHCI 0001.0301 32 slots 2 ports ? Gbps 0x3 impl SATA mode
+flags: ncq pm led clo only pmp pio slum part 
+SATA Device Info:
+S/N:      <REDACTED:numer seryjny dysku zapasowego>
+Product model number: WDC WD3200BEKX-60B7WT0
+Firmware version: 01.01A01
+Capacity: 625142448(2542eab0) sectors
+Enter is_pmbr_valid
+Warning: failed to 0xEE type in MBR
+[Info] getting gpt_ver env and gpt version = 3
+** Partition 18 not valid on device 0 **
+
+** Unable to use sata 0:18 for fatload **
+wd_read_boot_config: Error, File bootConfig does not exist, exit
+
+[ERROR]: Unknown bootState(6), boot CBR
+** Partition 18 not valid on device 0 **
+
+** Unable to use sata 0:18 for fatwrite **
+wd_write_boot_config: File bootConfig does not exist, run "wdpp set" command manually
+Start Boot Setup ... 
+---------------LOAD  NORMAL FW  TABLE(2) ---------------
+[ERR] rtk_plat_prepare_fw_image_from_SATA:Signature() error!
+==== boot_rescue_from_usb =====
+(Re)start USB...
+USB0:   USB EHCI 1.00
+scanning bus 0 for devices... 1 USB Device(s) found
+USB1:   USB XHCI 1.10
+scanning bus 1 for devices... Unknown request , typeReq = 0x200c 
+1 USB Device(s) found
+USB2:   USB XHCI 1.10
+scanning bus 2 for devices... Unknown request , typeReq = 0x200c 
+1 USB Device(s) found
+       scanning usb for storage devices... 0 Storage Device(s) found
+
+1: Hub,  USB Revision 2.0
+ - u-boot EHCI Host Controller 
+ - Class: Hub
+ - PacketSize: 64  Configurations: 1
+ - Vendor: 0x0000  Product 0x0000 Version 1.0
+   Configuration: 1
+   - Interfaces: 1 Self Powered 0mA
+     Interface: 0
+     - Alternate Setting 0, Endpoints: 1
+     - Class Hub
+     - Endpoint 1 In Interrupt MaxPacket 8 Interval 255ms
+
+2: Hub,  USB Revision 3.0
+ - u-boot XHCI Host Controller 
+ - Class: Hub
+ - PacketSize: 9  Configurations: 1
+ - Vendor: 0x0000  Product 0x0000 Version 1.0
+   Configuration: 1
+   - Interfaces: 1 Self Powered 0mA
+     Interface: 0
+     - Alternate Setting 0, Endpoints: 1
+     - Class Hub
+     - Endpoint 1 In Interrupt MaxPacket 8 Interval 255ms
+
+3: Hub,  USB Revision 3.0
+ - u-boot XHCI Host Controller 
+ - Class: Hub
+ - PacketSize: 9  Configurations: 1
+ - Vendor: 0x0000  Product 0x0000 Version 1.0
+   Configuration: 1
+   - Interfaces: 1 Self Powered 0mA
+     Interface: 0
+     - Alternate Setting 0, Endpoints: 1
+     - Class Hub
+     - Endpoint 1 In Interrupt MaxPacket 8 Interval 255ms
+
+
+USB device -1: device type unknown
+
+** Invalid boot device **
+Loading "wd_uboot.bin" from USB failed. Continue installing OS images
+
+** Invalid boot device **
+Loading "rescue.sata.dtb" from USB failed.
+rtkgpt_gen 458: dev 0, dev blksz 0x00000200
+rtkgpt_gen 459: dev 0, capacity 0x000000002542eab0
+rtkgpt_gen 521: update MBR, lba 0x0000000000000000, cnt 0x0000000000000001
+rtkgpt_gen 533: update GPT header, lba 0x0000000000000001, cnt 0x0000000000000001
+rtkgpt_gen 544: update alternate GPT header, lba 0x000000002542eaaf, cnt 0x0000000000000001
+rtkgpt_gen 553: update PTE, lba 0x0000000000000002, cnt 0x0000000000000020
+ret val = 0x00000000(OK)
+Saving Environment to FACTORY...
+[ENV] Writing to Factory... 
+[FAC] factory_save: NOR
+min erase size : 0x00001000
+*** adjust start addr : 0x88118000
+*** adjust end addr : 0x8811b000
+ecceccecc
+..........
+[FAC] Save to SPI (spi addr#:0x88118000, buf:0x07000000, total length:0x2600)
+[FAC] Save to SPI (seq#:0x61, pp:1)
+done
+BOOTP broadcast 1
+BOOTP broadcast 2
+BOOTP broadcast 3
+BOOTP broadcast 4
+BOOTP broadcast 5

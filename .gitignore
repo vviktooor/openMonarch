@@ -1,0 +1,20 @@
+# Memory dumps and disk images NEVER go into git (MAC, serial numbers, keys, WD tokens;
+# the repository is public-ready and git history is forever). Only logs and SHA256SUMS.
+dumps/*
+!dumps/SHA256SUMS
+zrzuty-PRYWATNE/
+*.bin
+*.img
+*.img.gz
+*.dd
+*.raw
+*.rom
+*.dump
+
+# Local notes and AI assistant files stay on the owner's machine
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+.env
+__pycache__/

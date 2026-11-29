@@ -1,0 +1,1049 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.28 17:57:07 =~=~=~=~=~=~=~=~=~=~=~=
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:1, seq#:0x61, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+AHCI 0001.0301 32 slots 2 ports ? Gbps 0x3 impl SATA mode
+flags: ncq pm led clo only pmp pio slum part 
+SATA Device Info:
+S/N:      WD-<REDACTED:serial>
+Product model number: WDC WD40EFAX-68JH4N1
+Firmware version: 83.00A83
+Capacity: 7814037168(1d1c0beb0) sectors
+Enter is_pmbr_valid
+[Info] getting gpt_ver env and gpt version = 3
+GPT: first_usable_lba: 0x0000000000000022
+GPT: last_usable_lba:  0x00000001D1C0BE8E
+GPT: last lba:         0x00000001D1C0BEB0
+alloc_read_gpt_entries: count = 128 * 128 = 16384
+validate_gpt_entries 158: 0xc1676a39 vs 0xc1676a39
+get_partition_info_efi: start 0x6a000, size 0x10000, name CONFIG
+reading bootConfig
+Filesize: 16 bytes
+16 bytes
+Warning: read blknr 0x6a425 but blkcnt is 0
+Warning: read blknr 0x6a425 but blkcnt is 0
+Size: 16, got: 16
+
+16 bytes read (take 40ms)
+
+[INFO]: bootState: BOOT_STATE_NO_OTA
+Start Boot Setup ... 
+---------------LOAD  NORMAL FW  TABLE(2) ---------------
+[INFO] fw desc table base: 0x00004400, count: 13
+Start loading fw (mode 2)...
+Kernel:
+	 FW Image to 0x03000000, size=0x00e5c200 (0x03e5c200)
+	 FW Image fr 0x00100000 
+DT:
+	 FW Image to 0x01f00000, size=0x0000b6e2 (0x01f0b6e2)
+	 FW Image fr 0x06100000 
+ROOTFS:
+	 FW Image to 0x02200000, size=0x00400000 (0x02600000)
+	 FW Image fr 0x02100000 
+Audio FW:
+	 FW Image to 0x01b00000, size=0x000defa0 (0x01bdefa0)
+	 FW Image fr 0x06300000 
+Setting bootargs to A
+Start A/V Firmware ...
+[AUDIO]RosStartTaskCreateHook!
+[bonding] 1295 chip
+ClassifyBonding num =  0x00000001 PB (PA)
+[FW]Bring up hwsetting
+Finish kylin_bring_temp hwsetting
+[Audio]SetTickRate  0x000000c8
+[ACPU] Set protect, start: 0x00000000 end: 0x00001000 moduleid:6
+
+HDMI Raw Enable: AC3, DTS, MPEG2 AAC, DDP, 
+
+SPDIF Raw Enable: AC3, DTS, MPEG2 AAC, 
+
+Force 2ch Format: DTS, DTSHD, AC3, DDP, MLP, AAC, WMAPRO, 
+
+[AO][InitHDMIVideoType]HDMI Frequecny 27, resolution 1
+
+
+@@@@@@@One Step TV System magic number = 0xc0de0bee, addr = 0xa001f800@@@@@@@
+
+@@@@@@@@@ boot_info->tv_sys.interfaceType 0
+vo->hdr_ctrl.hdr_out_ctrl_mode:0
+[VO]HDRModeConfig:vo->tv_cap.tv_type:0
+HDMIOff = 1 argp->hdmiInfo.hdmiMode:2 
+[VO]vo->is_hdmi_off_clock_on:0
+[VO_SetVideoStandard]st 1 p 1 0 0
+[VO_SetVideoStandard]dp_standard:1 data0  0x00000004 data1  0x00000000
+[VO_SetVideoStandard]HDMIoff 1 is_tve_on 0 user_cvbs_off 1
+lvds.format 0 port_setting  0x00000381 lvds_wb 0
+vo->mixer_call_dsr: 0x00000000
+[VO setTVStandard 1 3D 0 0]
+
+(TVE) TVE_DAC_mode 0,cmd->enProg 1!!
+~~comp 0, ch2 0, mode_3D 0!!
+VO:Disable HDMI interrupt!
+VO:HDMI poweroff!
+SetVideoStandard return!
+
+(VO_ConfigHDMI_InfoFrame) L:279, is_hdmi_plugin 0, hdmiMode 2!!Mode 2 dataByte1  0x00000000  0x00000000  0x00000000
+dataByte4  0x00000000  0x00000000 int0  0x00000000
+!!![VO]VO_ConfigHDMI_InfoFrame. There is no tve and hdmi, return.
+
+boot_info  0xa0000000 magic  0xffffffff en 255
+libfdt fdt_path_offset() returned FDT_ERR_NOTFOUND
+Info: Try to add new node /factory...
+*****************************************
+factory {
+	bootstate = "0";
+	bna = "0";
+	nbr = "F";
+	cbr = "A";
+	ver = "4.2.2";
+	serial = "<REDACTED:serial>";
+	ipaddr = "192.168.100.1";
+	ethaddr = "<REDACTED:mac>";
+};
+*****************************************
+
+
+EXPORT ENV AT 0x10000000, ENV size info:0x00002000,0x00001ffc,0x00000004
+rtk_preload_bootimages_spi : header info
+ 0x00000600 0x00067600 0x00010b00 0x00000000
+ 0x00005040 0x00000000 0x00000000 0x00026360
+ 0x00000000
+rtk_preload_bootimages_spi : load U-Boot 64 from 0x8819e020 to 0x01500000 with size 0x00026360
+rtk_preload_bootimages_spi : load BL31 from 0x88198fc0 to 0x10120000 with size 0x00005040
+copy_2nd_bootloader_and_run : src:0x01500000, dst:0x00021000, size:0x00028000
+Jumping to 2nd bootloader...
+
+
+U-Boot 2015.07-g5a4a178-dirty (Jun 22 2016 - 11:33:46 +0800)
+
+CPU  : Cortex-A53 Quad Core
+Board: Realtek QA Board
+DRAM:  1 GiB
+mapping memory 0x20000000-0x40000000 non-cached
+In:    serial
+Out:   serial
+Err:   serial
+Hit any key to stop autoboot:  0 
+rtk_plat_set_fw not port yet, use default configs
+## Flattened Device Tree blob at 01f00000
+   Booting using the fdt blob at 0x1f00000
+   reserving fdt memory region: addr=0 size=100000
+   reserving fdt memory region: addr=1f000 size=1000
+   reserving fdt memory region: addr=1b00000 size=400000
+   reserving fdt memory region: addr=1ffe000 size=4000
+   reserving fdt memory region: addr=2200000 size=400000
+   reserving fdt memory region: addr=2600000 size=800000
+   reserving fdt memory region: addr=2e00000 size=b800000
+   reserving fdt memory region: addr=10000000 size=14000
+   reserving fdt memory region: addr=12000000 size=3c00000
+   reserving fdt memory region: addr=22000000 size=200000
+   Using Device Tree in place at 0000000001f00000, end 0000000001f0e6e1
+Bring UP slave CPUs
+
+Starting Kernel ...
+
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.9.330 (kman@kmachine) (gcc version 10.2.1 20210110 (Debian 10.2.1-6) ) #1 SMP PREEMPT Wed Feb 12 13:49:46 UTC 2025
+[    0.000000] Boot CPU: AArch64 Processor [410fd034]
+[    0.000000] earlycon: uart8250 at MMIO32 0x0000000098007800 (options '')
+[    0.000000] bootconsole [uart8250] enabled
+[    0.000000] efi: Getting EFI parameters from FDT:
+[    0.000000] efi: UEFI not found.
+[    0.000000] [1;31mrsvmem_remap 143, rmem->name common@0[m
+[    0.000000] [1;31mrsvmem_remap 151, type rsvmem-remap[m
+[    0.000000] [1;31mrsvmem_remap 163, ioremap(1f000,1000)[m
+[    0.000000] [1;31mrsvmem_remap 167, ioremap(1f000,1000)[m
+[    0.000000] [1;31mrsvmem_remap 170, ioremap failed[m
+[    0.000000] [1;31mrsvmem_remap 143, rmem->name ringbuf@0[m
+[    0.000000] [1;31mrsvmem_remap 151, type rsvmem-remap[m
+[    0.000000] [1;31mrsvmem_remap 163, ioremap(1ffe000,4000)[m
+[    0.000000] [1;31mrsvmem_remap 167, ioremap(1ffe000,4000)[m
+[    0.000000] [1;31mrsvmem_remap 170, ioremap failed[m
+[    0.000000] [1;31mrsvmem_remap 143, rmem->name rbus@0[m
+[    0.000000] [1;31mrsvmem_remap 151, type rsvmem-remap[m
+[    0.000000] [1;31mrsvmem_remap 163, ioremap(98000000,200000)[m
+[    0.000000] [1;31mrsvmem_remap 167, ioremap(98000000,200000)[m
+[    0.000000] [1;31mrsvmem_remap 170, ioremap failed[m
+[    0.000000] cma: Reserved 32 MiB at 0x000000003e000000
+[    0.000000] percpu: Embedded 20 pages/cpu s44440 r8192 d29288 u81920
+[    0.000000] Detected VIPT I-cache on CPU0
+[    0.000000] CPU features: enabling workaround for ARM erratum 845719
+[    0.000000] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 258048
+[    0.000000] Kernel command line: earlycon=uart8250,mmio32,0x98007800 console=ttyS0,115200 init=/init androidboot.hardware=monarch androidboot.heapgrowthlimit=128m androidboot.heapsize=192m androidboot.storage=sata androidboot.selinux=permissive ver=4.2.2 sn=<REDACTED:serial>
+[    0.000000] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.000000] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+[    0.000000] Memory: 713164K/1048576K available (7484K kernel code, 752K rwdata, 3820K rodata, 2112K init, 446K bss, 302644K reserved, 32768K cma-reserved)
+[    0.000000] Virtual kernel memory layout:
+[    0.000000]     modules : 0xffffff8000000000 - 0xffffff8008000000   (   128 MB)
+[    0.000000]     vmalloc : 0xffffff8008000000 - 0xffffffbebfff0000   (   250 GB)
+[    0.000000]       .text : 0xffffff8008280000 - 0xffffff80089d0000   (  7488 KB)
+[    0.000000]     .rodata : 0xffffff80089d0000 - 0xffffff8008d90000   (  3840 KB)
+[    0.000000]       .init : 0xffffff8008d90000 - 0xffffff8008fa0000   (  2112 KB)
+[    0.000000]       .data : 0xffffff8008fa0000 - 0xffffff800905c200   (   753 KB)
+[    0.000000]        .bss : 0xffffff800905c200 - 0xffffff80090cbd04   (   447 KB)
+[    0.000000]     fixed   : 0xffffffbefe7f9000 - 0xffffffbefec00000   (  4124 KB)
+[    0.000000]     PCI I/O : 0xffffffbefee00000 - 0xffffffbeffe00000   (    16 MB)
+[    0.000000]     vmemmap : 0xffffffbf00000000 - 0xffffffc000000000   (     4 GB maximum)
+[    0.000000]               0xffffffbf00000000 - 0xffffffbf01000000   (    16 MB actual)
+[    0.000000]     memory  : 0xffffffc000000000 - 0xffffffc040000000   (  1024 MB)
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] 	CONFIG_RCU_FANOUT set to non-default value of 32
+[    0.000000] NR_IRQS:64 nr_irqs:64 0
+[    0.000000] arm_arch_timer: Architected cp15 timer(s) running at 27.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x63a1e71a3, max_idle_ns: 440795203123 ns
+[    0.000006] sched_clock: 56 bits at 27MHz, resolution 37ns, wraps every 4398046511093ns
+[    0.009097] [RTK-TIMER0] set mode: shutdown
+[    0.013808] [RTK-TIMER0] clocksource 0 register HZ
+[    0.019198] clocksource: rtk_timer0_counter: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 70787423951 ns
+[    0.030800] [RTK-TIMER1] clocksource 1 register HZ
+[    0.036190] clocksource: rtk_timer1_counter: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 70787423951 ns
+[    0.047821] [1;31mrmem_count: 4[m
+[    0.051746] 
+[    0.053418] [1;31mrsvmem_remap 143, rmem->name common@0[m
+[    0.059690] [1;31mrsvmem_remap 151, type rsvmem-remap[m
+[    0.065765] [1;31mrsvmem_remap 163, ioremap(1f000,1000)[m
+[    0.072041] [1;31mrsvmem_remap 175, remap addr ffffff800800c000[m
+[    0.079109] [1;31mrsvmem_remap 184, save_remap_name common[m
+[    0.085672] [1;31mrsvmem_remap 203, save rpc_common_base[m
+[    0.092037] [1;31mrsvmem_remap 216, init common@0/common done[m
+[    0.098895] 
+[    0.100566] [1;31mrsvmem_remap 143, rmem->name ringbuf@0[m
+[    0.106933] [1;31mrsvmem_remap 151, type rsvmem-remap[m
+[    0.113018] [1;31mrsvmem_remap 163, ioremap(1ffe000,4000)[m
+[    0.119484] [1;31mrsvmem_remap 175, remap addr ffffff8008010000[m
+[    0.126535] [1;31mrsvmem_remap 184, save_remap_name ringbuf[m
+[    0.133193] [1;31mrsvmem_remap 210, save rpc_ringbuf_base[m
+[    0.139646] [1;31mrsvmem_remap 216, init ringbuf@0/ringbuf done[m
+[    0.146693] 
+[    0.148367] [1;31mrsvmem_remap 143, rmem->name ramoops@0[m
+[    0.154736] [1;31mrsvmem_remap 151, type ramoops[m
+[    0.160325] [1;31mrsvmem_remap 154, value is not match[m
+[    0.166492] 
+[    0.168161] [1;31mrsvmem_remap 143, rmem->name rbus@0[m
+[    0.174247] [1;31mrsvmem_remap 151, type rsvmem-remap[m
+[    0.180324] [1;31mrsvmem_remap 163, ioremap(98000000,200000)[m
+[    0.187086] [1;31mrsvmem_remap 175, remap addr ffffff8009200000[m
+[    0.194140] [1;31mrsvmem_remap 184, save_remap_name rbus[m
+[    0.200515] [1;31mrsvmem_remap 188, save rbus_addr[m
+[    0.206296] [1;31mrsvmem_remap 195, set rtk_rbus_barrier_flag to 1[m
+[    0.213639] [1;31mrsvmem_remap 216, init rbus@0/rbus done[m
+[    0.220510] Calibrating delay loop (skipped), value calculated using timer frequency.. 54.00 BogoMIPS (lpj=108000)
+[    0.232195] pid_max: default: 32768 minimum: 301
+[    0.237580] Security Framework initialized
+[    0.242206] SELinux:  Initializing.
+[    0.246323] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.253890] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.274018] ASID allocator initialised with 32768 entries
+[    0.302380] EFI services will not be available.
+[    0.355968] Detected VIPT I-cache on CPU1
+[    0.356027] CPU1: Booted secondary processor [410fd034]
+[    0.388068] Detected VIPT I-cache on CPU2
+[    0.388107] CPU2: Booted secondary processor [410fd034]
+[    0.420192] Detected VIPT I-cache on CPU3
+[    0.420230] CPU3: Booted secondary processor [410fd034]
+[    0.420332] Brought up 4 CPUs
+[    0.454911] SMP: Total of 4 processors activated.
+[    0.460226] CPU features: detected feature: 32-bit EL0 Support
+[    0.466812] CPU features: detected feature: Kernel page table isolation (KPTI)
+[    0.479396] CPU: All CPU(s) started at EL2
+[    0.484044] alternatives: patching kernel code
+[    0.490182] devtmpfs: initialized
+[    0.511160] DMI not present or invalid.
+[    0.515802] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.526813] futex hash table entries: 1024 (order: 5, 131072 bytes)
+[    0.535246] pinctrl core: initialized pinctrl subsystem
+[    0.542937] NET: Registered protocol family 16
+[    0.568028] cpuidle: using governor ladder
+[    0.596722] cpuidle: using governor menu
+[    0.601237] vdso: 2 pages (1 code @ ffffff80089d7000, 1 data @ ffffff8008fa4000)
+[    0.609600] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.618965] DMA: preallocated 256 KiB pool for atomic allocations
+[    0.626108] ****** rtk_lockapi_init 649, chip: id=0x00000000, revision=0x00000a01
+[    0.635295] pstore: using zlib compression
+[    0.640820] console [pstore-1] enabled
+[    0.645062] pstore: Registered ramoops as persistent store backend
+[    0.652049] ramoops: attached 0x200000@0x22000000, ecc: 0/0
+[    0.664143] rtk_clk_of_init_data: clock-controller: lock used
+[    0.675330] [PINCTRL] driver init
+[    0.680985] [PINCTRL] init done
+[    0.697712] [GPIO] No default gpio need to set
+[    0.740444] ACPI: Interpreter disabled.
+[    0.745293] rtk-soc 9801a200.chip-info: chipinfo1: 0x00000000
+[    0.751953] Realtek Kylin RTD1295 (0x00006421) rev A01 (0x00010000) detected
+[    0.760157] [RTD129x_PM] Initial Power Management Driver
+[    0.766767] [RTD129x_PM] wakeup-gpio Cnt: en(2) act(2) list(2)
+[    0.773392] [RTD129x_PM] wakeup-gpio[0] States is disable![    0.779402]  (en:0 act:1 gpio:115)
+[    0.783265] [RTD129x_PM] wakeup-gpio[1] States is disable![    0.789268]  (en:0 act:0 gpio:134)
+[    0.793110] [RTD129x_PM] gpio-output-change Cnt: en(0) act(0) list(-2)
+[    0.800493] [RTD129x_PM] Wakeup Flags Set Default : 0x2c
+[    0.806497] [RTD129x_PM] as system-power-controller
+[    0.812436] SCSI subsystem initialized
+[    0.817083] usbcore: registered new interface driver usbfs
+[    0.823381] usbcore: registered new interface driver hub
+[    0.829454] usbcore: registered new device driver usb
+[    0.835761] dmi: Firmware registration failed.
+[    0.841733] NET: Registered protocol family 23
+[    0.848448] rtk-usb-manager 98000000.rtk_usb_power_manager: ENTER rtk_usb_manager_probe
+[    0.857716] rtk-usb-manager 98000000.rtk_usb_power_manager: parse_gpio_setting get power-gpio (id=19) OK
+[    0.868463] rtk-usb-manager 98000000.rtk_usb_power_manager: parse_gpio_setting get power-gpio (id=102) OK
+[    0.879318] rtk-usb-manager 98000000.rtk_usb_power_manager: __of_parse_gpio_setting power-gpio no found
+[    0.889968] mac_node: rtk_dwc3_drd status is okay
+[    0.895304] rtk-usb-manager 98000000.rtk_usb_power_manager: __of_parse_port_gpio_mapping port0 mapping gpio_num=19
+[    0.907014] mac_node: rtk_dwc3_u2host status is okay
+[    0.912646] rtk-usb-manager 98000000.rtk_usb_power_manager: __of_parse_port_gpio_mapping port1 mapping gpio_num=102
+[    0.924459] mac_node: ehci status is okay
+[    0.928997] slave_mac_node: ohci status is okay
+[    0.934133] rtk-usb-manager 98000000.rtk_usb_power_manager: __of_parse_port_gpio_mapping port2 mapping gpio_num=102
+[    0.945951] usb_soc_init START (drivers/soc/realtek/common/rtk_usb_rtd129x.c)
+[    0.954092] usb_iso_power_ctrl power_on ([0x98007fb0=0x0f000073)
+[    0.960884] set power_domain on ([0x98007fb0]=0x0f000073)
+[    0.967639] rtk-usb-manager 98000000.rtk_usb_power_manager: Realtek USB init OK
+[    0.975933] rtk-usb-manager 98000000.rtk_usb_power_manager: __gpio_on_off to set power off by gpio (id=19) OK
+[    0.987163] rtk-usb-manager 98000000.rtk_usb_power_manager: __gpio_on_off to set power off by gpio (id=102) OK
+[    0.998603] rtk-usb-manager 98000000.rtk_usb_power_manager: create_debug_files
+[    1.006874] rtk-usb-manager 98000000.rtk_usb_power_manager: rtk_usb_manager_probe OK (take 72 ms)
+[    1.017403] clocksource: Switched to clocksource arch_sys_counter
+[    1.024511] VFS: Disk quotas dquot_6.6.0
+[    1.029040] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.036983] FS-Cache: Loaded
+[    1.040340] pnp: PnP ACPI: disabled
+[    1.044584] [0;36mdrivers/soc/realtek/common/rtk_ion_of.c rtk_ion_probe[m
+[    1.052504] [0;36mdrivers/soc/realtek/common/rtk_ion_of.c rtk_ion_probe nr_heaps:5[m
+[    1.064312] [0;36mrtk_ion_probe: adding heap Audio of type 8 with 2600000@800000 (type:GEN_POOL)[m
+[    1.143914] [0;36mrtk_ion_probe: adding heap Media of type 7 with 3e000000@2000000 (type:CMA_POOL)[m
+[    1.154451] [0;36mrtk_ion_probe: adding heap Media of type 7 with 12000000@3c00000 (type:GEN_POOL)[m
+[    1.164974] [0;36mrtk_ion_probe: adding heap Media of type 7 with 2e00000@b800000 (type:GEN_POOL)[m
+[    1.177732] NET: Registered protocol family 2
+[    1.182913] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+[    1.191686] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+[    1.199765] TCP bind hash table entries: 8192 (order: 5, 131072 bytes)
+[    1.207333] TCP: Hash tables configured (established 8192 bind 8192)
+[    1.214578] UDP hash table entries: 512 (order: 2, 16384 bytes)
+[    1.221316] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes)
+[    1.228774] NET: Registered protocol family 1
+[    1.234081] Trying to unpack rootfs image as initramfs...
+[    1.536490] Freeing initrd memory: 4096K
+[    1.541568] rtk_i2c 98007d00.i2c: can't get pin state, bus recovery not support
+[    1.550557] rtk_i2c 98007c00.i2c: can't get pin state, bus recovery not support
+[    1.559256] rtk_i2c 9801b700.i2c: can't get pin state, bus recovery not support
+[    1.567944] rtk_i2c 9801b900.i2c: can't get pin state, bus recovery not support
+[    1.576635] rtk_i2c 9801bb00.i2c: can't get pin state, bus recovery not support
+[    1.586019] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    1.597629] audit: initializing netlink subsys (disabled)
+[    1.603820] audit: type=2000 audit(1.187:1): initialized
+[    1.610758] workingset: timestamp_bits=46 max_order=18 bucket_order=0
+[    1.619136] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.626125] FS-Cache: Netfs 'cifs' registered for caching
+[    1.632339] fuse init (API version 7.26)
+[    1.642852] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+[    1.651218] io scheduler noop registered
+[    1.655663] io scheduler deadline registered
+[    1.660592] io scheduler cfq registered (default)
+[    1.666338] [KML] sata phy port reset assert 0
+[    1.672225] [RTK_PWM] rtd1295_pwm_probe - hwpwm=(3) enable=(1) duty_rate=(10) clksrc_div=(1) clkout_div=(255)---  
+[    1.683923] [RTK_PWM] rtd1295_pwm_probe - defualt output frequence = 26367Hz ---  
+[    1.695766] [RTK_RPC] rpc driver initial begin
+[    1.701015] [31m[RTK_RPC]rpc is not paused & suspended[m
+[    1.709268] [RTK_RPC] rpc_int_base:ffffff800820d104
+[    1.714797] [RTK_RPC] acpu_irq:29
+[    1.718621] [RTK_RPC] rpc driver initial done
+[    1.725536] misc rtk_lockapi: registered.
+[    1.730094] [PUWRAP] begin pu_init
+[    1.733953] [PUWRAP] end pu_init result=0x0
+[    1.738927] [PUWRAP] pu_probe
+[    1.742323] [PUWRAP] success to probe pu wrapper device with USE_ION_ALLOCATOR
+[    1.750840] [RTK_VE1] vpu_probe
+[    1.754465] [RTK_VE1] vpu base address get from DTB physical base 
+[ROS: openRPC() intr_scpu_dev_r buf  0x00e2ffa1 s  0x00e2ffa1 e  0x00e4ffa1 i  0x00e2ffa1
+[ROS: openRPC() kern_scpu_dev_r buf  0x00f2ffa1 s  0x00f2ffa1 e  0x00f4ffa1 i  0x00f2ffa1
+[ROS: openStubRPC() intr_w buf  0x00e6ffa1 s  0x00e6ffa1 e  0x00e8ffa1 i  0x00e6ffa1
+[ROS: openStubRPC() kern_w buf  0x00f4ffa1 s  0x00f4ffa1 e  0x00f6ffa1 i  0x00f4ffa1[AVCPU] Set Debug level flag  0x81bf32ac *flag  0x01bdf0fc ucache  0xa1bdf0fc 
+[AVCPU] Set Debug level *ptrDebugFlag  0x00000001 
+-------------------
+Audio Version = 1a2f7506c85804e9f69488f37e89918ab5905d5a (KylinAudio Commit Date = Nov 12 17:07:10 2021
+Common Version = 16728dabf73aaed6492e39c52f131775582f8b1e
+Binary src compiled at Nov 18 2021 09:53:50
+Note = 
+-------------------
+
+
+
+
+[A] gloabl malloc size  0x003ffd48 
+a
+
+
+
+[A] gloabl malloc size  0x003ffd48 ptr  0x82e00000
+d
+
+
+
+[A] gloabl malloc size  0x00080000 ptr  0x83200000 (128K)
+
+
+
+
+[A] gloabl malloc size  0x00080000 ptr  0x83280000 (256K)
+d
+
+
+
+[A] gloabl malloc size  0x00100000 ptr  0x83300000 (512K)
+r-------------------
+Audio Version = 1a2f7506c85804e9f69488f37e89918ab5905d5a (KylinAudio Commit Date = Nov 12 17:07:10 2021
+Common Version = 16728dabf73aaed6492e39c52f131775582f8b1e
+Binary src compiled at Nov 18 2021 09:53:50
+Note = 
+-------------------
+=[AUDIO WARNING] 
+ do Remote Malloc. Size  0x001fe010 ptr  0x83400000
+
+[VO_Task_Poll]delta long!!354538
+[AUDIO WARNING] 
+ do Remote Malloc. Size  0x001fe010 ptr  0x835ff000
+0[AUDIO WARNING] 
+ do Remote Malloc. Size  0x0025f800 ptr  0x837fe000
+MD_AGENT_Init!!
+gpMdAgent  0x82e00008 gpMdAgent->cmdRingBuf  0x82e00018
+@@get_SYS_CLOCK_ENABLE1_reg  0x13fe81f5
+x98040000, virtual base=0xffffff8008218000, size=0x8000
+[    1.916671] [RTK_VE1] res.start:0x98007000, bonding_value:0x0
+[    1.923282] [RTK_VE1].1712.s_ve1_irq:26 want to register ve1_irq_handler
+[    1.930958] [RTK_VE1].1728.s_ve2_irq:27 want to register ve2_irq_handler
+[    1.938586] [RTK_VE1] success to probe vpu device with non reserved video memory
+[    1.947394] [RTK_VE3] base address get from DTB physical base addr=0x98048000, virtual base=0xffffff8008224000, size=0x4000(actually=0x424)
+[    1.961802] [RTK_VE3] get clock controller s_ve3_clk=0xffffffc03bcd7100
+[    1.981427] [RTK_VE3] Get cti: 0x12
+[    1.985360] [RTK_VE3] dec kernel module
+[    1.989711] [RTK_VE3] Init single core at 0x        98048000 IRQ=28
+[    1.996794] [RTK_VE3] core[0] has HEVC
+[    2.001041] [RTK_VE3] core[0] has VP9
+[    2.005185] [RTK_VE3] core[0] has PP
+[    2.009513] [RTK_VE3] module inserted. Major = 0
+[    2.014862] memalloc: Linear Memory Allocator
+[    2.020250] [RTK_JPU] jpu_probe
+[    2.023860] [RTK_JPU] jpu base address get from DTB physical base addr=0x9803e000, virtual base=0xffffff8008221000, size=0x1000
+[    2.037042] [RTK_JPU] get clock controller s_jpu_clk=0xffffffc03bc5d900
+[    2.044566] [RTK_JPU] s_jpu_irq:25 want to register jpu_irq_handler
+[    2.051718] [RTK_JPU] success to probe jpu device with non reserved video memory
+[    2.060168] [RTK_JPU] jpu_init
+[    2.063635] [RTK_JPU] end jpu_init result=0x0
+[    2.159189] Serial: 8250/16550 driver, 3 ports, IRQ sharing disabled
+[    2.169377] console [ttyS0] disabled
+[    2.173491] 98007800.serial0: ttyS0 at MMIO 0x98007800 (irq = 194, base_baud = 1687500) is a 16550A
+[    2.183768] console [ttyS0] enabled
+[    2.183768] console [ttyS0] enabled
+[    2.191290] bootconsole [uart8250] disabled
+[    2.191290] bootconsole [uart8250] disabled
+[    2.218111] brd: module loaded
+[    2.229736] loop: module loaded
+[    2.234083] g2227 0-0012: g2227 rev219
+[    2.247294] g2227-regulator g2227-regulator: initialized
+[    2.254149] [KML] sata ahci port reset assert 0
+[    2.258841] ahci_rtk 9803f000.sata: [KML] port0 crt register = 0xbfd8f3d5
+[    2.265833] ahci_rtk 9803f000.sata: [KML] port0 crt register = 0xbfd8f3f5, after deassert
+[    2.274249] [KML] sata ahci port reset assert 1
+[    2.278935] ahci_rtk 9803f000.sata: [KML] port0 crt register = 0xbfd8f375
+[    2.285925] ahci_rtk 9803f000.sata: [KML] port0 crt register = 0xbfd8f3f5, after deassert
+[    2.294371] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x1111
+[    2.300203] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x5111
+[    2.306033] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x9111
+[    2.311863] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x336a0511
+[    2.318048] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x336a4511
+[    2.324231] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x336a8511
+[    2.330415] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xe0700111
+[    2.336599] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xe05c4111
+[    2.342783] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xe04a8111
+[    2.348966] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x150611
+[    2.354970] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x154611
+[    2.360975] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x158611
+[    2.366980] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xc6000a11
+[    2.373163] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xc6004a11
+[    2.379345] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xc6008a11
+[    2.385527] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x70000211
+[    2.391710] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x70004211
+[    2.397893] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x70008211
+[    2.404077] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xc6600a11
+[    2.410258] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xc6604a11
+[    2.416440] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xc6608a11
+[    2.422625] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x20041911
+[    2.428808] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x20045911
+[    2.434990] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x20049911
+[    2.441172] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x94aa2011
+[    2.447354] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x94aa6011
+[    2.453537] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x94aaa011
+[    2.459719] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x17171511
+[    2.465902] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x17175511
+[    2.472084] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x17179511
+[    2.478266] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x7701611
+[    2.484360] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x7705611
+[    2.490454] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x7709611
+[    2.496547] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x2a11
+[    2.502381] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x6a11
+[    2.508208] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xaa11
+[    2.514036] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x27710311
+[    2.520218] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x27684311
+[    2.526401] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x27648311
+[    2.532583] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x29001011
+[    2.538765] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x29005011
+[    2.544946] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x29009011
+[    2.551129] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xc0000c11
+[    2.557311] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xc0004c11
+[    2.563493] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0xc0008c11
+[    2.569676] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x271711
+[    2.575680] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x275711
+[    2.581685] phy-rtk-sata 9803ff00.sata_phy: phy0 para 0x279711
+[    2.587690] phy-rtk-sata 9803ff00.sata_phy: phy0 txdrv 0x94a72011
+[    2.593961] phy-rtk-sata 9803ff00.sata_phy: phy0 txdrv 0x94a76011
+[    2.600233] phy-rtk-sata 9803ff00.sata_phy: phy0 txdrv 0x94a7a011
+[    2.606503] phy-rtk-sata 9803ff00.sata_phy: phy0 txdrv 0x487a2111
+[    2.612774] phy-rtk-sata 9803ff00.sata_phy: phy0 txdrv 0x487a6111
+[    2.619045] phy-rtk-sata 9803ff00.sata_phy: phy0 txdrv 0x487aa111
+[    2.625317] phy-rtk-sata 9803ff00.sata_phy: phy0 rxsense 0x72100911
+[    2.631767] phy-rtk-sata 9803ff00.sata_phy: phy0 rxsense 0x72104911
+[    2.638217] phy-rtk-sata 9803ff00.sata_phy: phy0 rxsense 0x72108911
+[    2.644666] phy-rtk-sata 9803ff00.sata_phy: phy0 rxsense 0x27750311
+[    2.651116] phy-rtk-sata 9803ff00.sata_phy: phy0 rxsense 0x276e4311
+[    2.657563] phy-rtk-sata 9803ff00.sata_phy: phy0 rxsense 0x276c8311
+[    2.664044] phy-rtk-sata 9803ff00.sata_phy: init phy0 OK
+[    2.669514] ahci_rtk 9803f000.sata: rx error select to mac original
+[    2.677610] rtk-sfc 9801a800.sfc: gd25q80c (1024 Kbytes)
+[    2.689444] tun: Universal TUN/TAP device driver, 1.6
+[    2.694653] tun: (C) 1999-2004 Max Krasnyansky <maxk@qualcomm.com>
+[    2.702251] r8169 Gigabit Ethernet driver 2.7.2 loaded
+[    2.710273] r8169 98016000.gmac eth0: RTL8169SOC, XID 10900800 IRQ 22
+[    2.716921] r8169 98016000.gmac eth0: jumbo features [frames: 9200 bytes, tx checksumming: ko]
+[    2.725933] [Ethernet] Watch link status change.
+[    2.726058] PPP generic driver version 2.4.2
+[    2.726298] PPP BSD Compression module registered
+[    2.726305] PPP Deflate Compression module registered
+[    2.726324] PPP MPPE Compression module registered
+[    2.726930] rtk-uio 98000000.rbus: initialized
+[    2.727281] rtk-uio 9801b000.refclk: initialized
+[    2.727674] rtk-usb-phy-rle0599 98013824.usb_phy_rle0599: rtk_usb_rle0599_phy_probe: Chip 1295 revision is a01
+[    2.727789] rtk-usb-phy-rle0599 98013824.usb_phy_rle0599: Probe RTK USB 2.0 RLE0599 PHY
+[    2.728194] rtk-usb2phy 98028280.dwc3_drd_usb2phy: rtk_usb2phy_probe: Chip 1295 revision is a01
+[    2.728240] rtk-usb2phy 98028280.dwc3_drd_usb2phy: __get_phy_parameter 1329: #0 Get phy data v1 sub_node for phy0
+[    2.728267] rtk-usb2phy 98028280.dwc3_drd_usb2phy: __get_phy_parameter_v1 load page0 parameter
+[    2.728285] rtk-usb2phy 98028280.dwc3_drd_usb2phy: __get_phy_parameter_v1 load page1 parameter
+[    2.728354] rtk-usb2phy 98028280.dwc3_drd_usb2phy: drivers/usb/phy/phy-rtk-usb2.c Probe RTK USB 2.0 PHY
+[    2.728434] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: rtk_usb2phy_probe: Chip 1295 revision is a01
+[    2.728479] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: __get_phy_parameter 1329: #0 Get phy data v1 sub_node for phy0
+[    2.728505] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: __get_phy_parameter_v1 load page0 parameter
+[    2.728523] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: __get_phy_parameter_v1 load page1 parameter
+[    2.728598] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: drivers/usb/phy/phy-rtk-usb2.c Probe RTK USB 2.0 PHY
+[    2.729016] rtk-usb3phy 98013210.dwc3_drd_usb3phy: rtk_usb3phy_probe: Chip 1295 revision is a01
+[    2.729047] rtk-usb3phy 98013210.dwc3_drd_usb3phy: rtk_usb3phy_probe 691: #0 Get phy data v1 sub_node for phy0
+[    2.729069] rtk-usb3phy 98013210.dwc3_drd_usb3phy: __get_phy_parameter_v1 load parameter
+[    2.729135] rtk-usb3phy 98013210.dwc3_drd_usb3phy: drivers/usb/phy/phy-rtk-usb3.c Probe RTK USB 3.0 PHY
+[    2.729939] rtk-dwc3 98013200.rtk_dwc3_drd: Probe Realtek-SoC USB DWC3 Host Controller
+[    2.731038] rtk-dwc3 98013200.rtk_dwc3_drd: dwc3_rtk_probe: support drd_mode
+[    2.731154] rtk-usb-manager 98000000.rtk_usb_power_manager: rtk_usb_manager_schedule_work for 98013200.rtk_dwc3_drd
+[    2.731173] rtk-dwc3 98013200.rtk_dwc3_drd: dwc3_rtk_probe ok! (take 0 ms)
+[    2.731181] rtk-dwc3 98013200.rtk_dwc3_drd: dwc3_rtk_probe_work Start ...
+[    2.731237] rtk-dwc3 98013c00.rtk_dwc3_u2host: Probe Realtek-SoC USB DWC3 Host Controller
+[    2.731727] dwc3 98020000.dwc3_drd: fixed dwc3 globals register start address to 0x98028100
+[    2.732065] rtk-usb2phy 98028280.dwc3_drd_usb2phy: rtk_usb2_phy_init Init RTK USB 2.0 PHY
+[    2.732075] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_init Init RTK USB 2.0 PHY phy#0
+[    2.732079] check_phy_power
+[    2.732514] rtk-usb-manager 98000000.rtk_usb_power_manager: rtk_usb_manager_schedule_work for 98013c00.rtk_dwc3_u2host
+[    2.732534] rtk-dwc3 98013c00.rtk_dwc3_u2host: dwc3_rtk_probe ok! (take 0 ms)
+[    2.733494] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    2.733516] ehci-pci: EHCI PCI platform driver
+[    2.733702] ehci-rtk: EHCI realtek driver init
+[    2.733916] rtk-ehci 98013000.ehci: Probe Realtek-SoC USB EHCI Host Controller
+[    2.734011] rtk-ehci 98013000.ehci: ehci_rtk_drv_probe Enable fixed_async_list_addr_bug
+[    2.734109] rtk-usb-manager 98000000.rtk_usb_power_manager: rtk_usb_manager_schedule_work for 98013000.ehci
+[    2.734128] rtk-ehci 98013000.ehci: ehci_rtk_drv_probe OK (take 0 ms)
+[    2.734133] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_toggle ########## to toggle PAGE1_0xE0 BIT(2)
+[    2.734320] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[    2.734557] rtk-ohci 98013400.ohci: Probe Realtek-SoC USB OHCI Host Controller
+[    2.734739] rtk-usb-manager 98000000.rtk_usb_power_manager: rtk_usb_manager_schedule_work for 98013400.ohci
+[    2.734757] rtk-ohci 98013400.ohci: ohci_rtk_drv_probe OK (take 0 ms)
+[    2.735151] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_toggle disconnect to set Page0 0xE7=f1
+[    2.735160] rtk-usb2phy 98028280.dwc3_drd_usb2phy: rtk_usb2_phy_init Initialized RTK USB 2.0 PHY (take 4ms)
+[    2.735169] rtk-usb3phy 98013210.dwc3_drd_usb3phy: rtk_usb_phy_init Init RTK USB 3.0 PHY
+[    2.735177] rtk-usb3phy 98013210.dwc3_drd_usb3phy: do_rtk_usb_phy_init Init RTK USB 3.0 PHY phy#0
+[    2.735775] usbcore: registered new interface driver uas
+[    2.735961] usbcore: registered new interface driver usb-storage
+[    2.736109] rtk-rtc 9801b600.rtc: rtc wait_mtd_ready finish
+[    2.736504] rtk-rtc 9801b600.rtc: rtc open mtd success
+[    2.736763] rtk-rtc 9801b600.rtc: rtc open mtd success
+[    2.737263] rtk-rtc 9801b600.rtc: rtc core: registered rtk-rtc as rtc0
+[    2.737614] i2c /dev entries driver
+[    2.738919] rtk-reboot 98007680.reboot: set oe to 0
+[    2.741049] rtk-usb3phy 98013210.dwc3_drd_usb3phy: do_rtk_usb3_phy_toggle ########## to toggle PHY addr 0x09 BIT(9)
+[    2.742364] rtk-usb3phy 98013210.dwc3_drd_usb3phy: do_rtk_usb3_phy_toggle ########## PHY addr 0x1f = 0x7007
+[    2.742374] rtk-usb3phy 98013210.dwc3_drd_usb3phy: rtk_usb_phy_init Initialized RTK USB 3.0 PHY (take 8ms)
+[    2.744590] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: ENTER dwc3_rtk_type_c_probe
+[    2.744630] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: No mapping memory for type_c_reg_base!
+[    2.744639] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: Let type_c_reg_base = ffffff800947034c
+[    2.744751] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: Error rd_ctrl-gpio no found for RTD1295
+[    2.744762] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: Set device mode boot_check_time -1 ms ==> (Disable to check)
+[    2.744772] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: Set filter_config_channel_signal is False
+[    2.744789] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: Chip revision is a01 (support revision a01) to load A01 parameter
+[    2.744976] rtk-usb-manager 98000000.rtk_usb_power_manager: rtk_usb_manager_schedule_work for 98013200.rtk_dwc3_drd_type_c
+[    2.745006] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: create_debug_files
+[    2.745089] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: Exit dwc3_rtk_type_c_probe OK (take 0 ms)
+[    2.745219] rtk-dwc3 98013200.rtk_dwc3_drd: dwc3_rtk_initiated
+[    2.745244] rtk-dwc3 98013200.rtk_dwc3_drd: dwc3_rtk_probe_work End ... ok! (take 12 ms)
+[    2.745255] rtk-dwc3 98013c00.rtk_dwc3_u2host: dwc3_rtk_probe_work Start ...
+[    2.745762] dwc3 98029000.dwc3_u2host: fixed dwc3 globals register start address to 0x98031100
+[    2.745980] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: rtk_usb2_phy_init Init RTK USB 2.0 PHY
+[    2.745990] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: do_rtk_usb2_phy_init Init RTK USB 2.0 PHY phy#0
+[    2.745994] check_phy_power
+[    2.748053] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: do_rtk_usb2_phy_toggle ########## to toggle PAGE1_0xE0 BIT(2)
+[    2.749071] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: do_rtk_usb2_phy_toggle disconnect to set Page0 0xE7=f1
+[    2.749080] rtk-usb2phy 98031280.dwc3_u2host_usb2phy: rtk_usb2_phy_init Initialized RTK USB 2.0 PHY (take 0ms)
+[    2.749521] xhci-hcd xhci-hcd.4.auto: xHCI Host Controller
+[    2.749811] xhci-hcd xhci-hcd.4.auto: new USB bus registered, assigned bus number 1
+[    2.750199] xhci-hcd xhci-hcd.4.auto: hcc params 0x0220fe64 hci version 0x110 quirks 0x02010010
+[    2.750281] xhci-hcd xhci-hcd.4.auto: irq 16, io mem 0x98029000
+[    2.751429] hub 1-0:1.0: USB hub found
+[    2.751471] hub 1-0:1.0: 1 port detected
+[    2.751921] xhci-hcd xhci-hcd.4.auto: xHCI Host Controller
+[    2.752183] xhci-hcd xhci-hcd.4.auto: new USB bus registered, assigned bus number 2
+[    2.752281] usb usb2: We don't know the algorithms for LPM for this host, disabling LPM.
+[    2.753213] hub 2-0:1.0: USB hub found
+[    2.753253] hub 2-0:1.0: config failed, hub doesn't have any ports! (err -19)
+[    2.753901] rtk-usb-manager 98000000.rtk_usb_power_manager: rtk_usb_init_port_power_on for 98013c00.rtk_dwc3_u2host
+[    2.753914] rtk-usb-manager 98000000.rtk_usb_power_manager: __usb_port_power_on_off port1 power=on enable=0x1 enable_mask=0x1
+[    2.753925] rtk-usb-manager 98000000.rtk_usb_power_manager: gpio_num=102 enable_port=0x2 enable_port_mask=0x6  ==> No turn on
+[    2.753934] rtk-dwc3 98013c00.rtk_dwc3_u2host: dwc3_rtk_initiated
+[    2.753951] rtk-dwc3 98013c00.rtk_dwc3_u2host: dwc3_rtk_probe_work End ... ok! (take 12 ms)
+[    2.753962] rtk-ehci 98013000.ehci: ehci_rtk_probe_work Start ...
+[    2.753972] rtk-usb-phy-rle0599 98013824.usb_phy_rle0599: Init RTK USB phy-rle0599
+[    2.754075] rtk-usb-phy-rle0599 98013824.usb_phy_rle0599: rtk_rle0599_phy_toggle ########## to toggle Page1 addr 0xe0 BIT(2)
+[    2.755089] rtk-usb-phy-rle0599 98013824.usb_phy_rle0599: drivers/usb/phy/phy-rtk-rle0599.c Initialized RTK USB PHY rle0599
+[    2.755101] rtk-ehci 98013000.ehci: EHCI Host Controller
+[    2.755366] rtk-ehci 98013000.ehci: new USB bus registered, assigned bus number 3
+[    2.755609] rtk-ehci 98013000.ehci: irq 16, io mem 0x98013000
+[    2.769423] rtk-ehci 98013000.ehci: USB 2.0 started, EHCI 1.00
+[    2.770473] hub 3-0:1.0: USB hub found
+[    2.770514] hub 3-0:1.0: 1 port detected
+[    2.771008] rtk-usb-manager 98000000.rtk_usb_power_manager: rtk_usb_init_port_power_on for 98013000.ehci
+[    2.771020] rtk-usb-manager 98000000.rtk_usb_power_manager: __usb_port_power_on_off port2 power=on enable=0x1 enable_mask=0x3
+[    2.771029] rtk-ehci 98013000.ehci: ehci_rtk_probe_work End ... ok! (take 16 ms)
+[    2.771040] rtk-ohci 98013400.ohci: ohci_rtk_probe_work Start ...
+[    2.771054] rtk-ohci 98013400.ohci: Rtk Dmp OHCI
+[    2.771319] rtk-ohci 98013400.ohci: new USB bus registered, assigned bus number 4
+[    2.771339] rtk-ohci 98013400.ohci: _ohci_readl [USB Workaround] fixed force to enable ohci clock 
+[    2.772508] rtk-ohci 98013400.ohci: irq 16, io mem 0x98013400
+[    2.773453] rtk-thermal-sensor 9801d150.thermal-sensor: wait 25ms to be ready
+[    2.774887] rtk-wdt 9801b5b0.watchdog: start watchdog
+[    2.779110] hidraw: raw HID events driver (C) Jiri Kosina
+[    2.779267] device_boot_complete_init: boot complete init
+[    2.779270] boot_complete_proc_init: create proc
+[    2.779340] u32 classifier
+[    2.779345] Netfilter messages via NETLINK v0.30.
+[    2.779355] nfnl_acct: registering with nfnetlink.
+[    2.786859] nf_conntrack version 0.5.0 (6144 buckets, 24576 max)
+[    2.786991] ctnetlink v0.93: registering with nfnetlink.
+[    2.787092] nf_tables: (c) 2007-2009 Patrick McHardy <kaber@trash.net>
+[    2.787096] nf_tables_compat: (c) 2012 Pablo Neira Ayuso <pablo@netfilter.org>
+[    2.787205] xt_time: kernel timezone is -0000
+[    2.787212] ip_set: protocol 6
+[    2.806233] ip_tables: (C) 2000-2006 Netfilter Core Team
+[    2.806374] arp_tables: arp_tables: (C) 2002 David S. Miller
+[    2.824652] Initializing XFRM netlink socket
+[    2.824670] NET: Registered protocol family 17
+[    2.824687] NET: Registered protocol family 15
+[    2.824719] Bridge firewalling registered
+[    2.824739] Key type dns_resolver registered
+[    2.833833] Registered cp15_barrier emulation handler
+[    2.833931] hub 4-0:1.0: USB hub found
+[    2.833952] hub 4-0:1.0: 1 port detected
+[    2.834254] rtk-usb-manager 98000000.rtk_usb_power_manager: rtk_usb_init_port_power_on for 98013400.ohci
+[    2.834261] rtk-usb-manager 98000000.rtk_usb_power_manager: __usb_port_power_on_off port2 power=on enable=0x3 enable_mask=0x3
+[    2.834288] rtk-usb-manager 98000000.rtk_usb_power_manager: __gpio_on_off to set power on by gpio (id=102) OK
+[    2.834297] rtk-ohci 98013400.ohci: ohci_rtk_probe_work End ... ok! (take 64 ms)
+[    2.834304] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: dwc3_rtk_type_c_probe_work Start ...
+[    2.834309] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: dwc3_rtk_type_c_init set debounce = 0x7f (check--> 0xff)
+[    2.834313] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: rtk_type_c_init
+[    2.834360] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: switch_type_c_plug_config dr_mode=0 cc=0x0
+[    2.835406] type_c_plug_config: cc=0x0 val_cc=0x0 usb_typec_ctrl_cc1_0=0x0
+[    2.844610] Registered setend emulation handler
+[    2.845026] registered taskstats version 1
+[    2.848618] rtk-fan 9801bc00.rtk_fan: rtk_fan_probe Enter ..
+[    2.848746] rtk-fan 9801bc00.rtk_fan: rtk_fan_probe Exit
+[    2.849132] rtk-ccsc rtk-ccsc: initialized
+[    2.849252] rtk-rtc 9801b600.rtc: rtc open mtd success
+[    2.853707] rtk-rtc 9801b600.rtc: setting system clock to 2026-11-22 04:28:20 UTC (1795321700)
+[    2.853844] emmc_ip: clk_regmap_gate_disable_unused
+[    2.853852] cr: clk_regmap_gate_disable_unused
+[    2.853857] emmc: clk_regmap_gate_disable_unused
+[    2.853861] nf: clk_regmap_gate_disable_unused
+[    2.853874] ur1: clk_regmap_gate_disable_unused
+[    2.853878] ur2: clk_regmap_gate_disable_unused
+[    2.853883] i2c4: clk_regmap_gate_disable_unused
+[    2.853898] pll_ddsb: clk_pll_disable_unused
+[    3.865410] rtk-dwc3 98013200.rtk_dwc3_drd: dwc3_rtk_set_dr_mode: To disable power
+[    3.865469] rtk-usb-manager 98000000.rtk_usb_power_manager: __usb_port_power_on_off port0 power=off enable=0x0 enable_mask=0x1
+[    3.865490] rtk-usb-manager 98000000.rtk_usb_power_manager: __gpio_on_off to set power off by gpio (id=19) OK
+[    3.865498] rtk-dwc3 98013200.rtk_dwc3_drd: switch_dwc3_dr_mode dr_mode=0
+[    3.865502] dwc3 98020000.dwc3_drd: dwc3_drd_to_stop_all START....
+[    3.865652] dwc3 98020000.dwc3_drd: dwc3_drd_to_stop_all END....
+[    3.875658] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: First check USB_DR_MODE_PERIPHERAL
+[    3.875661] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: First time device mode check is Diable
+[    3.875673] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: dwc3_rtk_type_c_probe_work End ... ok! (take 1036 ms)
+[    3.987175] ttyS0 - failed to request DMA
+[    3.992176] Freeing unused kernel memory: 2112K
+starting pid 1218, tty '': '/etc/rc.sh'
+initramfs: mount all in /etc/fstab
+[    4.249422] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: host_device_switch: usb cable connection change
+[    4.259247] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: switch_type_c_plug_config dr_mode=1 cc=0x1
+[    4.269617] type_c_plug_config: cc=0x1 val_cc=0x22ef0071 usb_typec_ctrl_cc1_0=0x22ef0071
+[    4.277918] rtk-dwc3 98013200.rtk_dwc3_drd: switch_dwc3_dr_mode dr_mode=USB_DR_MODE_HOST
+[    4.286214] dwc3 98020000.dwc3_drd: dwc3_drd_to_host START....
+[    4.292220] dwc3 98020000.dwc3_drd: dwc3_drd_to_host: call dwc3_core_soft_reset
+[    4.299718] rtk-usb2phy 98028280.dwc3_drd_usb2phy: rtk_usb2_phy_init Init RTK USB 2.0 PHY
+[    4.308101] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_init Init RTK USB 2.0 PHY phy#0
+[    4.317282] check_phy_power
+[    4.322187] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_toggle ########## to toggle PAGE1_0xE0 BIT(2)
+[    4.333623] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_toggle disconnect to set Page0 0xE7=f1
+[    4.343429] rtk-usb2phy 98028280.dwc3_drd_usb2phy: rtk_usb2_phy_init Initialized RTK USB 2.0 PHY (take 44ms)
+[    4.353504] rtk-usb3phy 98013210.dwc3_drd_usb3phy: rtk_usb_phy_init Init RTK USB 3.0 PHY
+[    4.361799] rtk-usb3phy 98013210.dwc3_drd_usb3phy: do_rtk_usb_phy_init Init RTK USB 3.0 PHY phy#0
+[    4.376724] rtk-usb3phy 98013210.dwc3_drd_usb3phy: do_rtk_usb3_phy_toggle ########## to toggle PHY addr 0x09 BIT(9)
+[    4.388721] rtk-usb3phy 98013210.dwc3_drd_usb3phy: do_rtk_usb3_phy_toggle ########## PHY addr 0x1f = 0x7000
+[    4.398704] rtk-usb3phy 98013210.dwc3_drd_usb3phy: rtk_usb_phy_init Initialized RTK USB 3.0 PHY (take 44ms)
+[    4.409018] xhci-hcd xhci-hcd.5.auto: xHCI Host Controller
+[    4.414831] xhci-hcd xhci-hcd.5.auto: new USB bus registered, assigned bus number 5
+[    4.423324] xhci-hcd xhci-hcd.5.auto: hcc params 0x0220fe64 hci version 0x110 quirks 0x02010010
+[    4.432260] xhci-hcd xhci-hcd.5.auto: irq 16, io mem 0x98020000
+[    4.438876] hub 5-0:1.0: USB hub found
+[    4.442747] hub 5-0:1.0: 1 port detected
+[    4.446973] xhci-hcd xhci-hcd.5.auto: xHCI Host Controller
+[    4.452712] xhci-hcd xhci-hcd.5.auto: new USB bus registered, assigned bus number 6
+[    4.460628] usb usb6: We don't know the algorithms for LPM for this host, disabling LPM.
+[    4.469333] hub 6-0:1.0: USB hub found
+[    4.473209] hub 6-0:1.0: 1 port detected
+[    4.473221] xhci-hcd xhci-hcd.5.auto: RTK_phy_toggle to call RTK_dwc3_usb2_phy_toggle (wValue=10 port=0 status=206e1)
+[    4.473228] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_toggle ########## to toggle PAGE1_0xE0 BIT(2)
+[    4.474238] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_toggle connect to set Page0 0xE7=81
+[    4.508263] dwc3 98020000.dwc3_drd: dwc3_drd_to_host END....
+[    4.524073] rtk-dwc3 98013200.rtk_dwc3_drd: dwc3_rtk_set_dr_mode: To enable power
+[    4.531765] rtk-usb-manager 98000000.rtk_usb_power_manager: __usb_port_power_on_off port0 power=on enable=0x1 enable_mask=0x1
+[    4.543373] rtk-usb-manager 98000000.rtk_usb_power_manager: __gpio_on_off to set power on by gpio (id=19) OK
+[    4.553454] rtk-dwc3-type_c 98013200.rtk_dwc3_drd_type_c: Connection change OK: IN host mode to attach device at cc1 (cc_status=0x3b)
+[    4.577444] xhci-hcd xhci-hcd.5.auto: RTK_phy_toggle to call RTK_dwc3_usb2_phy_toggle (wValue=10 port=0 status=202a0)
+[    4.588311] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_toggle ########## to toggle PAGE1_0xE0 BIT(2)
+[    4.599735] rtk-usb2phy 98028280.dwc3_drd_usb2phy: do_rtk_usb2_phy_toggle disconnect to set Page0 0xE7=f1
+[    4.609559] usb usb5-port1: port 1, status 0100, change 0001, 12 Mb/s
+Unable to open persistent property directory /data/vendor/property errno: 2
+property_service: 1.0.0 started...
+[    6.009480] ahci_rtk 9803f000.sata: masking port_map 0x3 -> 0x1
+[    6.015605] ahci_rtk 9803f000.sata: AHCI 0001.0301 32 slots 2 ports 6 Gbps 0x1 impl platform mode
+[    6.024706] ahci_rtk 9803f000.sata: flags: ncq sntf pm led clo only pmp fbs pio slum part ccc sadm sds apst 
+[    6.043175] scsi host0: ahci_rtk
+[    6.051089] scsi host1: ahci_rtk
+[    6.054674] ata1: SATA max UDMA/133 mmio [mem 0x9803f000-0x9803ffff] port 0x100 irq 17
+[    6.062820] ata2: DUMMY
+initramfs: property_service(read-only) started, pid=1242, retry=1, model=monarch2
+initramfs: wait main storage
+[    6.273425] phy-rtk-sata 9803ff00.sata_phy: power on phy0
+[    6.279041] phy-rtk-sata 9803ff00.sata_phy: [KML] crt register = 0xbfd8f3f5
+[    6.286205] phy-rtk-sata 9803ff00.sata_phy: [KML] crt register = 0xbfd8f7f5, after deassert
+[    6.401006] start dump register from port 0
+[    6.405302] 0x10 = 0x400040
+[    6.408173] 0x14 = 0x0
+[    6.410599] 0x18 = 0x4016
+[    6.413285] 0x20 = 0x80
+[    6.415799] 0x24 = 0xffffffff
+[    6.418847] 0x28 = 0x133
+[    6.421450] 0x2c = 0x300
+[    6.424046] 0x30 = 0x4050002
+[    6.427005] 0x34 = 0x0
+[    6.429430] 0x38 = 0x0
+[    6.431848] 0x3c = 0x0
+[    6.434273] dump register finish
+[    6.977413] ata1: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+[    6.984215] ata1.00: ATA-10: WDC WD40EFAX-68JH4N1, 83.00A83, max UDMA/133
+[    6.991181] ata1.00: 7814037168 sectors, multi 16: LBA48 NCQ (depth 31/32)
+[    6.998663] ata1.00: configured for UDMA/133
+[    7.003502] scsi 0:0:0:0: Direct-Access     ATA      WDC WD40EFAX-68J 0A83 PQ: 0 ANSI: 5
+[    7.041878] sd 0:0:0:0: [sda] 7814037168 512-byte logical blocks: (4.00 TB/3.64 TiB)
+[    7.042315] sd 0:0:0:0: Attached scsi generic sg0 type 0
+[    7.055302] sd 0:0:0:0: [sda] 4096-byte physical blocks
+[    7.060876] sd 0:0:0:0: [sda] Write Protect is off
+[    7.065862] sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+[    7.132307]  sda: sda1 sda2 sda3 sda4 sda5 sda6 sda7 sda8 sda9 sda10 sda11 sda12 sda13 sda14 sda15 sda16 sda17 sda18 sda19 sda20 sda21 sda22 sda23 sda24
+[    7.149606] sd 0:0:0:0: [sda] Attached SCSI disk
+/
+initramfs: /dev/sda is ready
+Stop watchdog
+initramfs: start fsck and resize
+e2fsck 1.46.2 (28-Feb-2021)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/dev/sda19: 13/51296 files (0.0% non-contiguous), 54979/204800 blocks
+resize2fs 1.46.2 (28-Feb-2021)
+The filesystem is already 204800 (4k) blocks long.  Nothing to do!
+
+e2fsck 1.46.2 (28-Feb-2021)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/dev/sda20: 13/51296 files (0.0% non-contiguous), 55159/204800 blocks
+resize2fs 1.46.2 (28-Feb-2021)
+The filesystem is already 204800 (4k) blocks long.  Nothing to do!
+
+e2fsck 1.46.2 (28-Feb-2021)
+/dev/sda21: recovering journal
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/dev/sda21: 12/51296 files (0.0% non-contiguous), 7727/204800 blocks
+resize2fs 1.46.2 (28-Feb-2021)
+The filesystem is already 204800 (4k) blocks long.  Nothing to do!
+
+e2fsck 1.46.2 (28-Feb-2021)
+/dev/sda22: recovering journal
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+Free blocks count wrong (484344, counted=484342).
+Fix? yes
+
+Free inodes count wrong (129343, counted=129341).
+Fix? yes
+
+
+/dev/sda22: ***** FILE SYSTEM WAS MODIFIED *****
+/dev/sda22: 1731/131072 files (0.1% non-contiguous), 39946/524288 blocks
+resize2fs 1.46.2 (28-Feb-2021)
+The filesystem is already 524288 (4k) blocks long.  Nothing to do!
+
+-------- Sleep 1 Second for recovering journal -------
+[   10.515840] EXT4-fs (sda19): mounted filesystem with ordered data mode. Opts: (null)
+initramfs: mounting squashfs'd image.cfs
+-------------------------------
+initramfs: mount tmpfs config partition
+[   12.444956] EXT4-fs (sda21): mounted filesystem with ordered data mode. Opts: (null)
+-------------------------------
+initramfs: mount data partition
+[   12.489569] EXT4-fs (sda22): mounted filesystem with ordered data mode. Opts: (null)
+ln: /lib/./libproperty.so: File exists
+[   12.616695] random: crng init done
+property_service: 1.0.0 started...
+initramfs: property_service started, pid=1383, retry=1
+initramfs: running realworld system_init
+Insert Kernel Driver
+[   14.084674] exfat: loading out-of-tree module taints kernel.
+[   14.092591] exFAT: file-system version 5.8-2arter97
+[   14.115043] jnl: driver (UFSD_HEAD UFSD_HEAD_r337272_b385) loaded at ffffff8000a00000
+[   14.228428] ufsd: module license 'Commercial product' taints kernel.
+[   14.234964] Disabling lock debugging due to kernel taint
+[   14.263723] ufsd: driver (UFSD_HEAD UFSD_HEAD_r337272_b385, acl, sd2(5), tr, car) loaded at ffffff8000a11000
+[   14.263723] NTFSJ support included
+[   14.263723] FAT support included
+[   14.263723] exFAT support included
+[   14.263723] Hfs+J support included
+[   14.263723] Build_for__Realtek_RTD1X95_ARMv8-64_k4.9.119_2018-12-17_UFSD_HEAD_r337272_b385
+[   14.295980] ufsd: PAGE_SIZE=4K, THREAD_SIZE=16k
+[   14.302412] ufsd: Kernel .config hash: original 0xda0582ba, current 0x26f01a2a, not matched.
+[   14.311066] ufsd: Kernel .config hash: original 0xda0582ba, current 0x26f01a2a, not matched
+/usr/sbin/set_device_id.sh: Generate device id = <REDACTED:device-id>
+Stop rsyslog daemon:
+Starting rsyslog daemon:
+hardware init
+[   14.747085] Button: Init RTB LKM
+[   14.750598] Reset Button: The button state is currently: 1
+[   14.756256] Reset Button: The button is mapped to IRQ: 359
+[   14.794876] [RTK_PWM] pwm_store_enable	====  the same, do nothing (hwpwm=3, value=1) 
+[   14.836556] r8169 98016000.gmac eth0: rtl_csiar_cond == 0 (loop: 100, delay: 10).
+[   14.845533] r8169 98016000.gmac eth0: rtl_csiar_cond == 1 (loop: 100, delay: 10).
+[   14.854443] r8169 98016000.gmac eth0: link down
+[validate_start_sshd] Root privilege is enabled, try to search sshd from USB...
+init_scsi_mapping.sh: 1 Disk SCSI hosts detected.
+_sysfs_read_str: '/proc/sys/vm/block_dump'
+    ATA pass-through(16) cdb: [85 06 0c 00 10 00 03 00 00 00 00 00 00 00 ef 00]
+Updating certificates in /etc/ssl/certs...
+
+/dev/sda:
+ setting Advanced Power Management level to disabled
+SG_IO: bad/missing sense data, sb[]:  70 00 05 00 00 00 00 0a 04 51 40 00 21 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+ APM_level	= not supported
+Changing disk sda timeout from 30 to 90
+
+/dev/sda:
+ setting Advanced Power Management level to 0x01 (1)
+SG_IO: bad/missing sense data, sb[]:  70 00 05 00 00 00 00 0a 04 51 40 01 21 04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+ APM_level	= not supported
+119 added, 0 removed; done.
+Starting system message bus
+dumpe2fs 1.46.2 (28-Feb-2021)
+e2fsck 1.46.2 (28-Feb-2021)
+[   97.916108] EXT4-fs (sda24): barriers disabled
+[   98.094857] EXT4-fs (sda24): mounted filesystem with ordered data mode. Opts: noinit_itable,barrier=0,resgid=990
+Setting up swapspace version 1, size = 2147479552 bytes
+UUID=<REDACTED:uuid>
+[   98.191572] Adding 2097148k swap on /dev/sda23.  Priority:-1 extents:1 across:2097148k 
+sudo: unable to resolve host MyCloud-<REDACTED>: Temporary failure in name resolution
+sed: /etc/samba/smb.conf: No such file or directory
+$Starting SMBD services: 
+$Starting NMBD services: 
+Starting system message bus
+mkdir: can't create directory '/var/run/dbus': File exists
+dbus-daemon[2659]: Failed to start message bus: The pid file "/var/run/dbus/pid" exists, if the message bus is not running, remove this file
+sudo: unable to resolve host MyCloud-<REDACTED>: Temporary failure in name resolution
+Starting atopacctd
+cannot switch on process accounting: Function not implemented
+Starting atop system monitor  atop
+atop started
+sudo: unable to resolve host MyCloud-<REDACTED>: Temporary failure in name resolution
+Starting otaclient
+otaclient started
+sudo: unable to resolve host MyCloud-<REDACTED>: Temporary failure in name resolution
+analyticlog -l INFO -s reset_button.sh -m linkdetect string:reason:Lan link down
+led cmd : HW_CTRL.sh LED netLinkDown
+sudo: unable to resolve host MyCloud-<REDACTED>: Temporary failure in name resolution
+System Ready.
+Starting kdpappmgr
+sudo: unable to resolve host MyCloud-<REDACTED>: Temporary failure in name resolution
+start connservice
+kdpappmgr started
+starting nasadmin, please remember to restart restsdk and otaclient; or using the 'start2' instead in future
+Starting nasadmin
+add_monit_monitor connservice
+nasadmin started
+[LogPP] 1.2.5
+{"file":"ip_filter.go","fn":"(*IPFilter).updateFilter","importPath":"github.com/wdc-csbu/nasadmin/internal/rest/server","line":120,"message":"ip filter rebuilt","msgid":"ip filter"}
+2026/11/22 04:30:06 initializing logging ...
+2026/11/22 04:30:06 initializing server ...
+2026/11/22 04:30:06 deploying ...
+2026/11/22 04:30:07 starting TLS service ...
+2026/11/22 04:30:07 starting http service ...
+[  119.910787] EXT4-fs (sda24): re-mounted. Opts: barrier=0,commit=5
+[  126.574865] nf_conntrack: default automatic helper assignment has been turned off for security reasons and CT-based  firewall rule not found. Use the iptables CT target to attach helpers instead.
+add header success
+add header success
+Starting monit
+monit started
+
+Please press Enter to activate this console. [  257.079628] ata1: exception Emask 0x10 SAct 0x0 SErr 0x4050202 action 0xe frozen
+[  257.087267] ata1: irq_stat 0x00400000, PHY RDY changed
+[  257.092626] ata1: SError: { RecovComm Persist PHYRdyChg CommWake DevExch }
+[  257.099813] ata1: hard resetting link<4 B 0x80-0xFF: szum linii><1 B 0x80-0xFF: szum linii>p<3 B 0x80-0xFF: szum linii><3 B 0x80-0xFF: szum linii><2 B 0x80-0xFF: szum linii>~<1 B 0x80-0xFF: szum linii><4 B 0x80-0xFF: szum linii><4 B 0x80-0xFF: szum linii> <1 B 0x80-0xFF: szum linii>,<1 B 0x80-0xFF: szum linii>~C9<1 B 0x80-0xFF: szum linii><1 B 0x80-0xFF: szum linii>@<3 B 0x80-0xFF: szum linii>6A<1 B 0x80-0xFF: szum linii><1 B 0x80-0xFF: szum linii><7 B 0x80-0xFF: szum linii>{<1 B 0x80-0xFF: szum linii>?<1 B 0x80-0xFF: szum linii><1 B 0x80-0xFF: szum linii>|<5 B 0x80-0xFF: szum linii><3 B 0x80-0xFF: szum linii>>@<1 B 0x80-0xFF: szum linii>?<1 B 0x80-0xFF: szum linii>~g<3 B 0x80-0xFF: szum linii>?|<2 B 0x80-0xFF: szum linii>

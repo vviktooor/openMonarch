@@ -1,0 +1,25 @@
+﻿# 2026-11-22 — flashrom read 1
+# Command: flashrom -p ch341a_spi -r dumps\gd25q80_1.bin
+# Exit code: 0, czas: 9s
+
+flashrom v1.8.0 on Windows 10.0 (x86_64)
+flashrom is free software, get the source code at https://flashrom.org
+
+libusb: info [winusb_get_device_list] The following device has no driver: 'USB\VID_046D&PID_C084&LAMPARRAY\6&2B6715E0&1&148138773533_SLOT00'
+libusb: info [winusb_get_device_list] libusb will not be able to access it
+libusb: warning [set_composite_interface] failure to read interface number for HID\HID_DEVICE_SYSTEM_VHF\7&22721DBB&0&0000, using default value
+Cannot detach the existing USB driver. Claiming the interface may fail. LIBUSB_ERROR_NOT_SUPPORTED
+Found GigaDevice flash chip "GD25Q80(B)" (1024 kB, SPI) on ch341a_spi.
+===
+This flash part has status UNTESTED for operations: WP
+The test status of this chip may have been updated in the latest development
+version of flashrom. If you are running the latest development version,
+please email a report to flashrom@flashrom.org if any of the above operations
+work correctly for you with this flash chip. Please include the flashrom log
+file for all operations you tested (see the man page for details), and mention
+which mainboard or programmer you tested in the subject line.
+You can also try to follow the instructions here:
+https://www.flashrom.org/contrib_howtos/how_to_mark_chip_tested.html
+Thanks for your help!
+Reading flash... done.
+

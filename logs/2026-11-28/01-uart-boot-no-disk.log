@@ -1,0 +1,8559 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.11.28 17:15:42 =~=~=~=~=~=~=~=~=~=~=~=
+ink fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+<1 B 0x80-0xFF: szum linii>
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+link fail, power off sata & reset
+resetting ...
+
+C1:80000000
+C2
+?
+C3h
+hwsetting size: 000005EC
+C4
+f 
+5-5
+Goto FSBL: 0x10100000
+<=============================================>
+fsbl_main: sys_secure_type = 0x0000BEEE
+fsbl_main: sys_boot_type = 0x00000001
+fsbl_main: sys_boot_enc = 0x00000000
+fsbl_main: sys_bisr_done = 0x00000000
+sys_hwsetting_size:00000600
+sys_bootcode_size:00067600
+sys_secure_fsbl_size:00010B00
+sys_secure_os_size:00000000
+sys_bl31_size:00005040
+sys_rsa_key_fw_size:00000000
+sys_rsa_key_tee_size:00000000
+sys_rescue_size:00026360
+
+HwSetting:
+hwsetting_blk_no:88120800
+hwsetting_total_size:00000680
+hwsetting_blk_count:00000680
+
+Bootcode:
+bootcode_blk_no:88120E80
+bootcode_total_size:00067620
+bootcode_blk_count:00067620
+
+FSBL:
+secure_fsbl_blk_no:881884A0
+secure_fsbl_total_size:00010B20
+secure_fsbl_blk_count:00010B20
+
+TEE OS:
+secure_os_blk_no:88198FC0
+secure_os_total_size:00000000
+secure_os_blk_count:00000000
+
+BL31:
+bl31_blk_no:88198FC0
+bl31_total_size:00005060
+bl31_blk_count:00005060
+
+RSA Key Fw:
+rsa_key_fw_blk_no:8819E020
+rsa_key_fw_total_size:00000000
+rsa_key_fw_blk_count:00000000
+
+RSA Key TEE:
+rsa_key_tee_blk_no:8819E020
+rsa_key_tee_total_size:00000000
+rsa_key_tee_blk_count:00000000
+
+Rescue:
+rescue_blk_no:8819E020
+rescue_total_size:00026380
+rescue_blk_count:00026380
+********** FW_TYPE_BOOTCODE **********
+fwInfo->fwType: 00000001
+fwInfo->isGolden: 00000001
+fwInfo->ddrReadAddr: 00520000
+fwInfo->ddrDestAddr: 00020000
+fwInfo->flashType: 00000001
+fwInfo->flashUnitSize: 00000001
+fwInfo->flashOffset: 88120E80
+fwInfo->dataSize: 00067620
+body_size:00067600
+flash_unit_no:88120E80
+flash_unit_count:00067620
+real_size:000675C0
+sha256 Fw 
+j bootcode jump address:00020000
+64b
+
+
+4.2.2
+
+CPU  : Cortex-A53 quad core - AARCH32
+Board: Realtek QA Board
+DRAM:  256 MiB
+Watchdog: Disabled
+Cache: Enabled
+Non-Cache Region: 1 MB@0x07900000
+nor flash id [0x00c84014]
+sector 256k en: 0
+sector  64k en: 1
+sector  32k en: 1
+sector   4k en: 1
+page_program  : 1
+max capacity  : 0x00100000
+spi type name : GD25Q80C_08Mbit
+[SATA] enable SATA interface
+[SATA] spread-spectrum disable
+Factory: NOR
+Factory: pp:0, seq#:0x60, size:0x2400
+------------can't find tmp/factory/000BootParam.h
+Set HDMI TX OFF
+In:    serial
+Out:   serial
+Err:   serial
+Net:   Realtek PCIe GBE Family Controller mcfg = 0024
+dev->name=r8168#0
+*** Reboot-Action invalid ***
+Hit Esc or Tab key to enter console mode or rescue linux:  0 
+------------can't find tmp/factory/recovery
+======== Checking into android recovery ====
+
+start link port 0
+<6 B 0x80-0xFF: szum linii><13 B 0x80-0xFF: szum linii><1 B 0x80-0xFF: szum linii><2 B 0x80-0xFF: szum linii><2 B 0x80-0xFF: szum linii><4 B 0x80-0xFF: szum linii><2 B 0x80-0xFF: szum linii><2 B 0x80-0xFF: szum linii><16 B 0x80-0xFF: szum linii><8 B 0x80-0xFF: szum linii><13 B 0x80-0xFF: szum linii><45 B 0x80-0xFF: szum linii><6 B 0x80-0xFF: szum linii><6 B 0x80-0xFF: szum linii><19 B 0x80-0xFF: szum linii><20 B 0x80-0xFF: szum linii><1 B 0x80-0xFF: szum linii><32 B 0x80-0xFF: szum linii><4 B 0x80-0xFF: szum linii>

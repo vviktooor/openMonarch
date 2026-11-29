@@ -1,0 +1,177 @@
+# 2026-11-22 — wybrane ciągi ASCII z dumps/gd25q80_1.bin (SHA-256 4088aa67…d80a)
+# Metoda: python, ciągi drukowalne >= 8 znaków, filtr: u-boot|realtek|rtd|monarch|bootcode|version|hwsetting|20xx|bl31|tee|fsbl
+# Offset (hex)  ciąg (ucięty do 100 znaków). Tylko obserwacje, bez interpretacji.
+
+0x10288 11720412623
+0x10442 bootcode2nd_loadaddr=0x00021000
+0x10462 bootcode2ndtmp_loadaddr=0x01500000
+0x105fc rootfs_loadaddr=0x02200000
+0x18288 11720412623
+0x18442 bootcode2nd_loadaddr=0x00021000
+0x18462 bootcode2ndtmp_loadaddr=0x01500000
+0x185fc rootfs_loadaddr=0x02200000
+0x6db0f bootcode2ndtmp_loadaddr=0x01500000
+0x6db32 bootcode2nd_loadaddr=0x00021000
+0x6db85 rootfs_loadaddr=0x02200000
+0x70356 U-Boot 2012.07
+0x70e11 bootcode2ndtmp_loadaddr
+0x70e3b %s : load U-Boot 64 from 0x%08x to 0x%08x with size 0x%08x
+0x70e77 %s : load BL31 from 0x%08x to 0x%08x with size 0x%08x
+0x70f8b Support BootCode64
+0x712d9 [ERR] %s:unknown version:%d
+0x71345 earlycon=uart8250,mmio32,0x98007800 console=ttyS0,115200 init=/init androidboot.hardware=monarch and
+0x716b4 [Info] getting gpt_ver env and gpt version = %d
+0x71a93 boot realtek platform
+0x71dd1 bootcode2nd_loadaddr
+0x71de6 Could not perform 2nd stage bootcode!!!
+0x71e0f load 2nd stage bootcode
+0x732e8 version:
+0x732f6 last_comp_version:
+0x74dbf BOOTCODE32
+0x74dca BOOTCODE64
+0x7567d Realtek FAT32 format utility v1.0
+0x76903  - Vendor: 0x%04x  Product 0x%04x Version %d.%d
+0x76fcc arm-linux-gnueabi-xgcc (Realtek ASDK-4.9.3 Build 2180) 4.9.3 20150413 (prerelease)
+0x77020 GNU ld (Realtek ASDK-4.9.3 Build 2180) 2.24.0.20141017
+0x77058 print monitor, compiler and linker version
+0x773bd Realtek> 
+0x77959 Warning: U-Boot configured device %s at address %llx,
+0x77a35 shouldn't call 2nd bootcode EXCEPT GOLDEN MODE!!
+0x77a67 2nd bootcode load address not found, SKIP!!
+0x77a94 2nd bootcode temp address not found, SKIP!!
+0x77bd3 HUSH_VERSION
+0x795ee gen ktee.
+0x795f9 write ktee.
+0x79606 ktee already gen.
+0x79619 compare ktee key.
+0x7963a burn_ktee
+0x7971d -keyset burn_ktee
+0x7972f '|_ write ktee key in efuse'
+0x79ade ** Invalid partition type "%.32s" (expect "U-Boot")
+0x7a272 Firmware version: %s
+0x7a3b3 id[80]: major version = 0x%04x
+0x7a3d2 id[81]: minor version = 0x%04x
+0x7a60b Firmware version: %s
+0x7b329 $Id: rtk_nand.c 337905 2010-10-18 01:32:27Z alexchang2131 $
+0x7b365 Realtek NAND Flash Driver Rev:%s (%s)
+0x7c303 unknown chip version (%x)
+0x7c31e Realtek PCIe GBE Family Controller mcfg = %04d
+0x7c34e mac_version == Unknown
+0x7c39e Realtek unknown chip version, assuming %s
+0x7d03e FDT_ERR_BADVERSION
+0x7d078 jenkins-MyCloudAndroid-5_0_4-QA-monarch-102
+0x7d2b8 11720412623
+0x7d5a9 incompatible version
+0x7dc91 Board: Realtek QA Board
+0x7e72c RTD119x000000001
+0x93282 /home2/ericwu/work/Kylin/fsbl/src/bin
+0x932c2 GNU C 4.9.3 20150413 (prerelease) -mlittle-endian -mtune=cortex-a53 -march=armv8-a -mcpu=cortex-a53 
+0x9337c GCC: (Realtek ASDK64-4.9.3 Build 2180) 4.9.3 20150413 (prerelease)
+0x96fd8 fsbl_main: sys_secure_type = 0x
+0x96ff8 fsbl_main: sys_boot_type = 0x
+0x97018 fsbl_main: sys_boot_enc = 0x
+0x97038 fsbl_main: sys_bisr_done = 0x
+0x97068 exit fsbl!
+0x97798 [HWsetting] parsed bytes comparing error !!
+0x97878 HwSetting:
+0x97888 hwsetting_blk_no:
+0x978a0 hwsetting_total_size:
+0x978b8 hwsetting_blk_count:
+0x978d0 Bootcode:
+0x978e0 bootcode_blk_no:
+0x978f8 bootcode_total_size:
+0x97910 bootcode_blk_count:
+0x97930 secure_fsbl_blk_no:
+0x97948 secure_fsbl_total_size:
+0x97960 secure_fsbl_blk_count:
+0x979d8 bl31_blk_no:
+0x979e8 bl31_total_size:
+0x97a00 bl31_blk_count:
+0x97a68 RSA Key TEE:
+0x97a78 rsa_key_tee_blk_no:
+0x97a90 rsa_key_tee_total_size:
+0x97aa8 rsa_key_tee_blk_count:
+0x97b30 hwsetting error!
+0x97b68 hwsetting failed retrun
+0x97b80 sys_hwsetting_size:
+0x97b98 sys_bootcode_size:
+0x97bb0 sys_secure_fsbl_size:
+0x97be0 sys_bl31_size:
+0x97c08 sys_rsa_key_tee_size:
+0x97c40 bootcode jump address:
+0x97e18 fw_version:
+0x97e28 [ERR] MMC:unknown fw version.
+0x97e98 FW_TYPE_BOOTCODE
+0x980d8 FW_TYPE_TEE
+0x98150 FW_TYPE_GOLD_TEE
+0x98188 FW_TYPE_BL31
+0x981a8 FW_TYPE_GOLD_BL31
+0x981d8 FW_TYPE_RSA_KEY_TEE
+0x982e0 FW_DESC_TABLE_V1_T_VERSION_1
+0x98300 FW_DESC_TABLE_V1_T_VERSION_11
+0x98320 FW_DESC_TABLE_V1_T_VERSION_21
+0x98390 [ERR] NAND:unknown version
+0x9b5e8 Built : 11:30:42, Jun 30 2016
+0x9b6f8 VERBOSE: bl31_setup
+0x9b70d INFO:    bl31_set_kernel_resume_entry: kernel_resume_entry = 0x%llx
+0x9b788 ERROR:   BL31 set uboot protect end address with the default value ! 
+0x9b7f8 INFO:    bl31_to_kernel: kernel_resume_entry = 0x%llx
+0x9b82f INFO:    bl31 jumps to kernel_resume entry
+0x9b85b INFO:    bl31 jumps to EL2 entry 
+0x9b890 NOTICE:  BL31: %s
+0x9b8a3 INFO:    BL31: Initializing runtime services
+0x9b8d1 INFO:    BL31: Initializing BL32
+0x9b8f3 INFO:    BL31: Initialized BL32
+0x9b914 INFO:    EXIT BL31
+0x9b94b bl31/bl31_main.c
+0x9b9b4 INFO:    BL31: Preparing for EL3 exit to %s world
+0x9ba98 bl31/interrupt_mgmt.c
+0x9bb0d bl31/bl31_context_mgmt.c
+0x9bf50 opteed_init_optee_ep_state
+0x9bf70 opteed_synchronous_sp_entry
+0x9bf90 optee_ctx
+0x9bf9a services/spd/opteed/opteed_common.c
+0x9bfbe optee_entry_point
+0x9bfd3 optee_ctx != NULL
+0x9bfe5 optee_ctx->c_rt_ctx == 0
+0x9bffe cm_get_context(SECURE) == &optee_ctx->cpu_ctx
+0x9c02c optee_ctx->c_rt_ctx != 0
+0x9c048 opteed_synchronous_sp_exit
+0x9c078 opteed_init
+0x9c088 opteed_smc_handler
+0x9c0a0 WARNING: No OPTEE provided by BL2 boot loader, Booting device without OPTEE initialization. SMC`s de
+0x9c154 services/spd/opteed/opteed_main.c
+0x9c19b &optee_ctx->cpu_ctx == cm_get_context(SECURE)
+0x9c1c9 optee_vectors == NULL
+0x9c1df ERROR:   Core_%u TEESMC_OPTEED_RETURN_ENTRY_DONE 
+0x9c212 ERROR:   Core_0 got optee_vectors (0x%llx)
+0x9c23e ERROR:   optee_vectors = 0x%llx
+0x9c2b0 opteed_std
+0x9c2bb opteed_fast
+0x9c2c8 opteed_sel1_interrupt_handler
+0x9c2e8 opteed_cpu_suspend_finish_handler
+0x9c310 opteed_system_off
+0x9c328 optee_vectors
+0x9c336 services/spd/opteed/opteed_pm.c
+0x9c356 get_optee_pstate(optee_ctx->state) == OPTEE_PSTATE_ON
+0x9c38c get_optee_pstate(optee_ctx->state) == OPTEE_PSTATE_SUSPEND
+0x9c3c7 get_optee_pstate(optee_ctx->state) == OPTEE_PSTATE_OFF
+0x9c400 opteed_system_reset
+0x9c418 opteed_cpu_off_handler
+0x9c430 opteed_cpu_suspend_handler
+0x9c498 opteed_cpu_on_finish_handler
+0xb85ed fdt_loadaddr=0x01FF2000
+0xb8621 rootfs_loadaddr=0x02200000
+0xb9800 U-Boot 2015.07-g5a4a178-dirty (Jun 22 2016 - 11:33:46 +0800)
+0xb9b80 Board: Realtek QA Board
+0xb9c40 Realtek> 
+0xb9d43 HUSH_VERSION
+0xba653 aarch64-linux-xgcc (Realtek ASDK64-4.9.3 Build 2180) 4.9.3 20150413 (prerelease)
+0xba6a5 GNU ld (Realtek ASDK64-4.9.3 Build 2180) 2.24.0.20141017
+0xba6df print monitor, compiler and linker version
+0xba710 boot realtek platform
+0xbb09c version:
+0xbb0aa last_comp_version:
+0xbb567 Warning: U-Boot configured device %s at address %llx,
+0xbd99d incompatible version
+0xbda74 FDT_ERR_BADVERSION

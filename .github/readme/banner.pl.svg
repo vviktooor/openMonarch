@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="WR · openMonarch">
+<style>
+.flicker{animation:flicker 7s steps(1) infinite}
+.glitch-a{animation:glitch-a 4.5s steps(1) infinite}
+.glitch-b{animation:glitch-b 4.5s steps(1) infinite}
+.slice{animation:slice 4.5s steps(1) infinite}
+.blink{animation:blink 1s steps(1) infinite}
+.beam{animation:beam 6s linear infinite}
+@keyframes flicker{0%,100%{opacity:1}31%{opacity:.86}32%{opacity:1}77%{opacity:.92}78%{opacity:1}}
+@keyframes glitch-a{0%,100%{opacity:0;transform:none}88%{opacity:.9;transform:translate(-9px,0)}90%{opacity:.9;transform:translate(7px,-3px)}92%{opacity:.9;transform:translate(-4px,2px)}94%{opacity:0;transform:none}}
+@keyframes glitch-b{0%,100%{opacity:0;transform:none}88%{opacity:.9;transform:translate(8px,2px)}90%{opacity:.9;transform:translate(-6px,0)}92%{opacity:.9;transform:translate(5px,-2px)}94%{opacity:0;transform:none}}
+@keyframes slice{0%,100%{transform:none}89%{transform:translate(14px,0)}91%{transform:translate(-10px,0)}93%{transform:none}}
+@keyframes blink{50%{fill-opacity:0}}
+@keyframes beam{from{transform:translateY(-60px)}to{transform:translateY(320px)}}
+@media (prefers-reduced-motion:reduce){.flicker,.glitch-a,.glitch-b,.slice,.blink,.beam{animation:none}}
+</style>
+<defs>
+<svg id="mark" xmlns="http://www.w3.org/2000/svg" width="420" height="218" viewBox="0 0 300 156" role="img" aria-label="WR - Monogram negatywowy"><defs><linearGradient id="signal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#42E7D3"/><stop offset=".55" stop-color="#20C9B0"/><stop offset="1" stop-color="#00B9BA"/></linearGradient></defs><g transform="translate(16,16) scale(1.0)"><path d="M0 0 L20 0 C27 0 31 4 35 10 L73 73 C76 79 78 79 78 71 L78 5 C78 1 82 4 87 8 L136 88 L157 56 L188 56 L146 118 C139 126 130 126 123 117 L100 81 L79 117 C76 124 73 124 69 124 C63 124 59 123 55 117 Z" fill="#FFFFFF"/><path d="M112 0 L220 0 C249 0 267 13 267 39 C267 60 255 74 235 79 L263 124 L226 124 L190 76 L202 56 L218 56 C229 56 235 51 235 42 C235 33 229 29 218 29 L162 29 C152 29 147 34 140 45 Z" fill="url(#signal)"/></g></svg>
+<clipPath id="card"><rect width="1200" height="300" rx="16"/></clipPath>
+<clipPath id="band1"><rect x="0" y="40" width="440" height="34"/></clipPath>
+<clipPath id="band2"><rect x="0" y="150" width="440" height="22"/></clipPath>
+<clipPath id="t1"><rect x="596" y="92" width="354" height="32"><animate attributeName="width" values="0;0;13;26;39;52;66;79;92;105;118;131;144;157;170;184;197;210;223;236;249;262;275;288;302;315;328;341;354" keyTimes="0;0.3077;0.3333;0.3590;0.3846;0.4103;0.4359;0.4615;0.4872;0.5128;0.5385;0.5641;0.5897;0.6154;0.6410;0.6667;0.6923;0.7179;0.7436;0.7692;0.7949;0.8205;0.8462;0.8718;0.8974;0.9231;0.9487;0.9744;1.0000" dur="1.3s" calcMode="discrete" fill="freeze"/></rect></clipPath><clipPath id="t2"><rect x="596" y="124" width="515" height="84"><animate attributeName="width" values="0;0;47;94;140;187;234;281;328;375;421;468;515" keyTimes="0;0.6522;0.6838;0.7154;0.7470;0.7787;0.8103;0.8419;0.8735;0.9051;0.9368;0.9684;1.0000" dur="2.3s" calcMode="discrete" fill="freeze"/></rect></clipPath><clipPath id="t3"><rect x="596" y="218" width="494" height="32"><animate attributeName="width" values="0;0;13;26;39;52;65;78;91;104;117;130;143;156;169;182;195;208;221;234;247;260;273;286;299;312;325;338;351;364;377;390;403;416;429;442;455;468;481;494" keyTimes="0;0.7812;0.7870;0.7928;0.7985;0.8043;0.8100;0.8158;0.8215;0.8273;0.8331;0.8388;0.8446;0.8503;0.8561;0.8618;0.8676;0.8734;0.8791;0.8849;0.8906;0.8964;0.9021;0.9079;0.9137;0.9194;0.9252;0.9309;0.9367;0.9424;0.9482;0.9539;0.9597;0.9655;0.9712;0.9770;0.9827;0.9885;0.9942;1.0000" dur="3.2s" calcMode="discrete" fill="freeze"/></rect></clipPath>
+<filter id="tint-signal"><feFlood flood-color="#20C9B0"/><feComposite in2="SourceAlpha" operator="in"/></filter>
+<filter id="tint-blue"><feFlood flood-color="#3267E9"/><feComposite in2="SourceAlpha" operator="in"/></filter>
+<linearGradient id="floor-fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".9"/></linearGradient>
+<mask id="floor"><rect width="1200" height="300" fill="url(#floor-fade)"/></mask>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20C9B0" stop-opacity="0"/><stop offset=".5" stop-color="#20C9B0" stop-opacity=".09"/><stop offset="1" stop-color="#20C9B0" stop-opacity="0"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="300" fill="#121B2B"/>
+<g stroke="#20C9B0" stroke-width="1" mask="url(#floor)" opacity=".5"><line x1="900" y1="150" x2="-600" y2="300"/><line x1="900" y1="150" x2="-450" y2="300"/><line x1="900" y1="150" x2="-300" y2="300"/><line x1="900" y1="150" x2="-150" y2="300"/><line x1="900" y1="150" x2="0" y2="300"/><line x1="900" y1="150" x2="150" y2="300"/><line x1="900" y1="150" x2="300" y2="300"/><line x1="900" y1="150" x2="450" y2="300"/><line x1="900" y1="150" x2="600" y2="300"/><line x1="900" y1="150" x2="750" y2="300"/><line x1="900" y1="150" x2="900" y2="300"/><line x1="900" y1="150" x2="1050" y2="300"/><line x1="900" y1="150" x2="1200" y2="300"/><line x1="900" y1="150" x2="1350" y2="300"/><line x1="900" y1="150" x2="1500" y2="300"/><line x1="900" y1="150" x2="1650" y2="300"/><line x1="900" y1="150" x2="1800" y2="300"/><line x1="900" y1="150" x2="1950" y2="300"/><line x1="900" y1="150" x2="2100" y2="300"/><line x1="900" y1="150" x2="2250" y2="300"/><line x1="900" y1="150" x2="2400" y2="300"/><g><line x1="0" y1="168" x2="1200" y2="168"/><line x1="0" y1="186" x2="1200" y2="186"/><line x1="0" y1="210" x2="1200" y2="210"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="276" x2="1200" y2="276"/><animateTransform attributeName="transform" type="translate" values="0 0;0 18" dur="1.6s" repeatCount="indefinite"/></g></g>
+<g class="flicker">
+<g transform="translate(60 41)">
+<g class="glitch-a" opacity="0"><use href="#mark" xlink:href="#mark" filter="url(#tint-signal)"/></g>
+<g class="glitch-b" opacity="0"><use href="#mark" xlink:href="#mark" filter="url(#tint-blue)"/></g>
+<use href="#mark" xlink:href="#mark"/>
+<g class="slice" clip-path="url(#band1)"><rect y="40" width="440" height="34" fill="#121B2B"/><use href="#mark" xlink:href="#mark"/></g>
+<g class="slice" clip-path="url(#band2)"><rect y="150" width="440" height="22" fill="#121B2B"/><use href="#mark" xlink:href="#mark"/></g>
+</g>
+<rect x="564" y="96" width="3" height="150" fill="#526077"/>
+<text x="600" y="112" clip-path="url(#t1)" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="20" fill="#D9DEE6">wr@root:~$ cd ~/openMonarch</text>
+<g class="glitch-a" opacity="0"><text x="600" y="196" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="72" font-weight="700" clip-path="url(#t2)" fill="#20C9B0">openMonarch</text></g>
+<g class="glitch-b" opacity="0"><text x="600" y="196" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="72" font-weight="700" clip-path="url(#t2)" fill="#3267E9">openMonarch</text></g>
+<text x="600" y="196" clip-path="url(#t2)" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="72" font-weight="700" fill="#FFFFFF">openMonarch</text>
+<text x="600" y="238" clip-path="url(#t3)" font-family="'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="20" fill="#20C9B0">&gt; Otwarty Linux dla WD My Cloud Home<tspan class="blink"> █</tspan></text>
+</g>
+<rect class="beam" width="1200" height="60" fill="url(#beam)"/>
+<path d="M0 1h1200M0 5h1200M0 9h1200M0 13h1200M0 17h1200M0 21h1200M0 25h1200M0 29h1200M0 33h1200M0 37h1200M0 41h1200M0 45h1200M0 49h1200M0 53h1200M0 57h1200M0 61h1200M0 65h1200M0 69h1200M0 73h1200M0 77h1200M0 81h1200M0 85h1200M0 89h1200M0 93h1200M0 97h1200M0 101h1200M0 105h1200M0 109h1200M0 113h1200M0 117h1200M0 121h1200M0 125h1200M0 129h1200M0 133h1200M0 137h1200M0 141h1200M0 145h1200M0 149h1200M0 153h1200M0 157h1200M0 161h1200M0 165h1200M0 169h1200M0 173h1200M0 177h1200M0 181h1200M0 185h1200M0 189h1200M0 193h1200M0 197h1200M0 201h1200M0 205h1200M0 209h1200M0 213h1200M0 217h1200M0 221h1200M0 225h1200M0 229h1200M0 233h1200M0 237h1200M0 241h1200M0 245h1200M0 249h1200M0 253h1200M0 257h1200M0 261h1200M0 265h1200M0 269h1200M0 273h1200M0 277h1200M0 281h1200M0 285h1200M0 289h1200M0 293h1200M0 297h1200" stroke="#000000" stroke-width="2" stroke-opacity=".28"/>
+<rect x="0" y="292" width="1200" height="8" fill="#20C9B0"/>
+<rect x="-240" y="292" width="240" height="8" fill="url(#shine)"><animateTransform attributeName="transform" type="translate" from="0 0" to="1440 0" begin="1s" dur="3.2s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#526077"/>
+</svg>
