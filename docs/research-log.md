@@ -53,7 +53,7 @@ Entry format: date · stage · what was done · result · status · evidence.
 
 - Step 2.1 (voltage measurement) skipped by decision D-002 (risk knowingly accepted).
 - Installed with approval: MSYS2 20260927 (winget, hash verified), flashrom 1.8.0 (pacman),
-  Zadig 2.9 (Akeo signature: Valid). The owner switched the CH341A driver to WinUSB.
+  Zadig 2.9 (Akeo signature: Valid). CH341A driver switched to WinUSB.
 - `flashrom -p ch341a_spi` (probe only): `Found GigaDevice flash chip "GD25Q80(B)" (1024 kB, SPI)`.
   The libusb warning "Cannot detach the existing USB driver" did not get in the way.
   Log: `logs/2026-11-22/01-flashrom-probe.txt`.
