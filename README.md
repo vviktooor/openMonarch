@@ -68,6 +68,7 @@ English is the default. Polish is fully available: [README.pl.md](README.pl.md),
 | `logs/YYYY-MM-DD/` | Raw tool and UART output (`.log`, `.txt`) and their analyses (`.md` English, `.pl.md` Polish) |
 | `tools/` | Python helper scripts (standard library only) |
 | `dumps/` | Only `SHA256SUMS`; the dumps themselves never enter Git |
+| `docs/images/` | Photos used by the guides (no serial numbers or MAC) |
 | `measurements/` | Measurements |
 
 ## Tests and quality
@@ -84,7 +85,7 @@ python3 .github/wr/repo_check.py .
 
 ## Documentation
 
-- [Deployment guide](docs/deployment.md) · [User guide](docs/user-guide.md) · [Technical guide](docs/technical-guide.md)
+- [Hardware setup](docs/hardware-setup.md) · [Deployment guide](docs/deployment.md) · [User guide](docs/user-guide.md) · [Technical guide](docs/technical-guide.md)
 - [Requirements and decisions](docs/requirements.md)
 - [Facts and hypotheses register](docs/inventory.md)
 - [Research log](docs/research-log.md)

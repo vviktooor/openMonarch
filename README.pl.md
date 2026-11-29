@@ -68,6 +68,7 @@ Domyślnie angielski. Polski jest w pełni dostępny: ten plik, `docs/pl/` i `*.
 | `logs/RRRR-MM-DD/` | Surowe wyjście narzędzi i UART (`.log`, `.txt`) oraz ich analizy (`.md` po angielsku, `.pl.md` po polsku) |
 | `tools/` | Skrypty pomocnicze w Pythonie (tylko biblioteka standardowa) |
 | `dumps/` | Tylko `SHA256SUMS`; same zrzuty nigdy nie trafiają do Gita |
+| `docs/images/` | Zdjęcia do instrukcji (bez numerów seryjnych i MAC) |
 | `measurements/` | Pomiary |
 
 ## Testy i jakość
@@ -84,7 +85,7 @@ python3 .github/wr/repo_check.py .
 
 ## Dokumentacja
 
-- [Instrukcja wdrożenia](docs/pl/deployment.md) · [Instrukcja użytkownika](docs/pl/user-guide.md) · [Przewodnik techniczny](docs/pl/technical-guide.md)
+- [Podłączenie sprzętu](docs/pl/hardware-setup.md) · [Instrukcja wdrożenia](docs/pl/deployment.md) · [Instrukcja użytkownika](docs/pl/user-guide.md) · [Przewodnik techniczny](docs/pl/technical-guide.md)
 - [Wymagania i decyzje](docs/pl/requirements.md)
 - [Rejestr faktów i hipotez](docs/pl/inventory.md)
 - [Dziennik badań](docs/pl/research-log.md)
