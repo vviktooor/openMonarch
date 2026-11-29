@@ -62,7 +62,7 @@ Tera Term is the better choice if you later want to send files over the console 
 1. **Programmer jumper:** on the CH341A set the jumper on pins **1–2** (programming mode). Pins 2–3 are UART mode, which
    is 5 V: never use that on this board.
 2. **Clip into the programmer:** the ribbon of the SOIC-8 clip ends in the green adapter. Put that adapter into the
-   ZIF socket in the position marked **25xx** (SPI chips) and close the lever. Pin 1 of the adapter must match pin 1
+   ZIF socket in the position marked **25xx** (SPI chips, the end next to the lever, not 24xx) and close the lever. Pin 1 of the adapter must match pin 1
    marked on the programmer silkscreen; the red (or coloured) wire of the ribbon is pin 1. See number 4 in the photo.
 3. **Find the chip:** the 8-leg chip GD25Q80 next to the heatsink (number 6). Pin 1 is marked with a small dot or
    notch on the chip.

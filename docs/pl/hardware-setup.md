@@ -62,7 +62,7 @@ Tera Term jest lepszy, jeśli później chcesz wysyłać pliki przez konsolę (Y
 1. **Zworka programatora:** na CH341A załóż zworkę na piny **1–2** (tryb programowania). Piny 2–3 to tryb UART,
    który daje 5 V: na tej płycie nigdy go nie używaj.
 2. **Klips do programatora:** taśma klipsa SOIC-8 kończy się zieloną przejściówką. Włóż ją do gniazda ZIF w pozycję
-   oznaczoną **25xx** (układy SPI) i zamknij dźwignię. Pin 1 przejściówki musi trafić na pin 1 oznaczony na nadruku
+   oznaczoną **25xx** (układy SPI, część przy dźwigni, nie 24xx) i zamknij dźwignię. Pin 1 przejściówki musi trafić na pin 1 oznaczony na nadruku
    programatora; czerwona (kolorowa) żyła taśmy to pin 1. Zobacz numer 4 na zdjęciu.
 3. **Znajdź układ:** 8-nóżkowy GD25Q80 obok radiatora (numer 6). Pin 1 oznacza mała kropka albo wcięcie na układzie.
 4. **Całkowicie wyłącz płytę** (zasilacz wyjęty, dysk wyjęty). CH341A sam zasila układ napięciem 3,3 V.
