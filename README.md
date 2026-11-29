@@ -84,7 +84,7 @@ python3 .github/wr/repo_check.py .
 
 ## Documentation
 
-- [Deployment guide](docs/deployment.md) · [User guide](docs/user-guide.md) · [Technical guide](docs/technical-guide.md)
+- [Hardware setup (UART, SPI)](docs/hardware-setup.md) · [Deployment guide](docs/deployment.md) · [User guide](docs/user-guide.md) · [Technical guide](docs/technical-guide.md)
 - [Requirements and decisions](docs/requirements.md)
 - [Facts and hypotheses register](docs/inventory.md)
 - [Research log](docs/research-log.md)
@@ -102,7 +102,7 @@ python3 .github/wr/repo_check.py .
 
 ## License
 
-Code (`tools/`, `.github/`) under the [MIT License](LICENSE). Documentation and logs under
+Code (`tools/`, `.github/`) under the [MIT License](LICENSE). Documentation, logs and photos under
 [CC BY 4.0](LICENSE-DOCS.md). Third-party projects referenced here keep their own licences. Author: WR.
 
 Found a bug or have an idea? [Open an issue](../../issues).
