@@ -34,7 +34,10 @@ Dwie osobne czynności, **nigdy jednocześnie**:
 
 1. **Ustaw adapter na 3,3 V.** Mały przełącznik `5V / 3V3` na górze adaptera przesuń na **3V3**.
    Ustala on poziom sygnałów TXD/RXD. Na `5V` podałbyś na płytę 5 V.
-2. **Podłącz tylko trzy przewody**, na krzyż (nadawanie jednej strony idzie do odbioru drugiej):
+2. **Użyj górnego rzędu przewodów w złączu adaptera.** Wtyk kabla adaptera ma dwa rzędy pinów. **Górny rząd**
+   to `RXD`, `TXD`, `GND`, `VCC` (zob. schemat pinów nadrukowany na adapterze) i tego używaliśmy.
+   Dolny rząd (`RTS`, `CTS`, `GND`, `5V`) nie jest tu potrzebny. Przed podłączeniem sprawdź z nadrukiem.
+3. **Podłącz tylko trzy przewody**, na krzyż (nadawanie jednej strony idzie do odbioru drugiej):
 
    | Adapter Waveshare | Złącze J2 na płycie |
    |---|---|
@@ -45,13 +48,13 @@ Dwie osobne czynności, **nigdy jednocześnie**:
 
    Opisy `GND`, `RX`, `TX` są nadrukowane przy J2 na płycie. Kolor każdego przewodu adaptera sprawdź na opisie
    adaptera albo w jego instrukcji; nie ufaj samym kolorom.
-3. Włóż adapter do USB. W Menedżerze urządzeń Windows pojawi się nowy port COM (u nas `COM6`).
-4. Otwórz terminal (PuTTY albo Tera Term): **Serial, ten port COM, 115200, 8 bitów danych, bez parzystości, 1 bit stopu,
+4. Włóż adapter do USB. W Menedżerze urządzeń Windows pojawi się nowy port COM (u nas `COM6`).
+5. Otwórz terminal (PuTTY albo Tera Term): **Serial, ten port COM, 115200, 8 bitów danych, bez parzystości, 1 bit stopu,
    bez kontroli przepływu**. Włącz zapis do pliku.
-5. Podłącz zasilacz płyty. Od razu pojawi się tekst startu (`fsbl_main…`, `U-Boot…`, potem jądro).
+6. Podłącz zasilacz płyty. Od razu pojawi się tekst startu (`fsbl_main…`, `U-Boot…`, potem jądro).
    - Krzaki zamiast tekstu: zła prędkość (musi być 115200).
    - Nic: zamienione TX i RX albo brak GND.
-6. Do samego podglądu nic więcej nie trzeba. Żeby wpisywać (np. `loady` w U-Boot), musi być podłączony przewód TXD→RX.
+7. Do samego podglądu nic więcej nie trzeba. Żeby wpisywać (np. `loady` w U-Boot), musi być podłączony przewód TXD→RX.
 
 > Czemu nie CH341A jako UART? Ma tryb UART (zworka 2–3), ale jego TXD i RXD mają ok. **5 V** (zmierzyliśmy to).
 > To za dużo dla płyty. Użyj prawdziwego adaptera 3,3 V.

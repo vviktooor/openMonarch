@@ -34,7 +34,10 @@ Two separate jobs, **never at the same time**:
 
 1. **Set the adapter to 3.3 V.** Slide the small `5V / 3V3` switch on top of the adapter to **3V3**.
    It sets the signal level of TXD/RXD. On `5V` you would feed 5 V into the board.
-2. **Wire three lines only**, crossed (one side's transmit goes to the other side's receive):
+2. **Use the upper row of the cable connector.** The adapter's cable plug has two rows of pins. The **upper row**
+   carries `RXD`, `TXD`, `GND`, `VCC` (see the pin diagram printed on the adapter); that is the one we used.
+   The lower row (`RTS`, `CTS`, `GND`, `5V`) is not needed here. Check against the printed labels before plugging in.
+3. **Wire three lines only**, crossed (one side's transmit goes to the other side's receive):
 
    | Waveshare adapter | Board header J2 |
    |---|---|
@@ -45,13 +48,13 @@ Two separate jobs, **never at the same time**:
 
    The labels `GND`, `RX`, `TX` are printed next to J2 on the board. Check the colour of each adapter wire against
    the label on the adapter or its manual; do not trust colours alone.
-3. Plug the adapter into USB. Windows shows a new COM port (ours was `COM6`) in Device Manager.
-4. Open a terminal (PuTTY or Tera Term): **Serial, the COM port, 115200, 8 data bits, no parity, 1 stop bit, no flow control**.
+4. Plug the adapter into USB. Windows shows a new COM port (ours was `COM6`) in Device Manager.
+5. Open a terminal (PuTTY or Tera Term): **Serial, the COM port, 115200, 8 data bits, no parity, 1 stop bit, no flow control**.
    Turn logging to a file on.
-5. Plug in the board's power supply. Boot text appears at once (`fsbl_main…`, `U-Boot…`, then the kernel).
+6. Plug in the board's power supply. Boot text appears at once (`fsbl_main…`, `U-Boot…`, then the kernel).
    - Garbage characters: wrong speed (must be 115200).
    - Nothing at all: TX and RX swapped, or GND missing.
-6. To only watch, nothing more is needed. To type (for example `loady` in U-Boot), the TXD→RX wire must be connected.
+7. To only watch, nothing more is needed. To type (for example `loady` in U-Boot), the TXD→RX wire must be connected.
 
 > Why not the CH341A for UART? It has a UART mode (jumper 2–3), but its TXD and RXD sit at about **5 V**
 > (we measured it). That is too much for the board. Use a real 3.3 V adapter.
