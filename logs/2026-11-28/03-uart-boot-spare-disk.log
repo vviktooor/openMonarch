@@ -116,7 +116,7 @@ start link port 0
 AHCI 0001.0301 32 slots 2 ports ? Gbps 0x3 impl SATA mode
 flags: ncq pm led clo only pmp pio slum part 
 SATA Device Info:
-S/N:      <REDACTED:numer seryjny dysku zapasowego>
+S/N:      <REDACTED:serial>
 Product model number: WDC WD3200BEKX-60B7WT0
 Firmware version: 01.01A01
 Capacity: 625142448(2542eab0) sectors
