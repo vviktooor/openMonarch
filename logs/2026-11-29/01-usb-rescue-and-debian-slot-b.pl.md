@@ -51,5 +51,5 @@ kopia plików użytkownika wykonana 2026-11-28).
 
 1. Potwierdzić, że ustawienia `vm.*` z R-14 działają po restarcie i przy dużym kopiowaniu.
 2. Sprawdzić nocny backup hypervisora (R-13).
-3. Samba skonfigurowana ręcznie (kopia `smb.conf.orig`); przenieść konfigurację do roli Ansible `nas_samba` w repo home labu właściciela.
+3. Samba skonfigurowana ręcznie (kopia `smb.conf.orig`); opcjonalnie przenieść konfigurację do narzędzia zarządzania konfiguracją właściciela.
 4. Swap `/dev/sda23` (2 GiB) włączony w `/etc/fstab` po UUID.

@@ -166,10 +166,10 @@ Entry format: date · stage · what was done · result · status · evidence.
 - Plan: `docs/debian-nas-plan.md`. Status: NOT VERIFIED (document only).
 - TrueNAS ruled out (x86-64 only). Direction: Debian 13 arm64 + Fireblossom `r7` kernel in slot B,
   USB boot from an alpine-builder image, rehearsal on a spare disk.
-- Finding from the owner's home lab: this NAS is the storage target of the hypervisor backups (about 1.1 TB,
-  including the only archives of two deleted VMs). Whether it is this unit: to be confirmed. Gate G0 (data copy)
+- Finding: this NAS holds backups of another machine on the owner's network, some of them the only copies.
+  Whether it is this unit: to be confirmed. Gate G0 (data copy)
   before any write to the original disk.
-- Decision D-008: Debian + Samba via Ansible (owner's home lab repository), no OMV at first.
+- Decision D-008: Debian + plain Samba, no OMV at first.
 
 ## 2026-11-28 · Stage 5 · UART console behind a password + analysis of SSH via USB
 

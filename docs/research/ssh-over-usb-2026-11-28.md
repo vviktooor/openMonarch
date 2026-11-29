@@ -74,7 +74,7 @@ squashfs xz, built 2025-11-24), CACHE, DATA (ext4 2 GB), SWAP, DISKVOLUME1 (ext4
 
 ### State of the hypervisor backups on the disk (RO check, gate G0)
 
-Confirmed: this unit is the owner's home lab backup NAS. On DISKVOLUME1, in the backup directory,
-253 files, about 1209 GB, including 14 full backups each of two deleted VMs (newest from 2026-11-22, protected).
+Confirmed: this unit is the owner's backup NAS. DISKVOLUME1 holds the backup directory with files that exist
+nowhere else.
 Existence and sizes checked; **integrity (zstd -t / vma) not tested**.
 The copies existed **only here** → they had to be secured before any write to the disk.

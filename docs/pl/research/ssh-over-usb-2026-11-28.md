@@ -74,7 +74,7 @@ squashfs xz, zbudowany 2025-11-24), CACHE, DATA (ext4 2 GB), SWAP, DISKVOLUME1 (
 
 ### Stan kopii hypervisora na dysku (weryfikacja RO, bramka G0)
 
-Potwierdzono: ten egzemplarz to NAS z kopiami home labu właściciela. Na DISKVOLUME1, w katalogu kopii,
-253 pliki, ok. 1209 GB, w tym po 14 pełnych kopii dwóch usuniętych VM (najnowsze z 2026-11-22, chronione).
+Potwierdzono: ten egzemplarz to NAS z kopiami właściciela. Na DISKVOLUME1 jest katalog kopii z plikami,
+których nie ma nigdzie indziej.
 Sprawdzono istnienie i rozmiary; **integralności (zstd -t / vma) nie testowano**.
 Kopie istniały **tylko tutaj** → przed jakimkolwiek zapisem na dysk trzeba je było zabezpieczyć.
