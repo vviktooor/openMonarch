@@ -21,7 +21,7 @@ z oryginalnym dyskiem.
 - D-006 (2026-11-22, właściciel): nazwa repo `openmonarch` (obecnie `openMonarch`); docelowo możliwa publikacja,
   stąd zakaz binariów w historii gita.
 - D-007 (2026-11-22, właściciel): UART przez dedykowany adapter USB-UART 3,3 V zamiast CH341A z diodą/rezystorem.
-- D-008 (2026-11-28, właściciel): NAS po instalacji Debiana = Debian + Samba konfigurowana przez Ansible (bez OpenMediaVault na start).
+- D-008 (2026-11-28, właściciel): NAS po instalacji Debiana = Debian + zwykła Samba (bez OpenMediaVault na start).
 - D-009 (2026-11-29, właściciel): instalacja Debiana 13 + kernela Fireblossom w slocie B od razu na oryginalnym dysku 4 TB
   (bez próby na dysku zapasowym), po kopii partycji 1–23 w trybie tylko do odczytu.
 - D-010 (2026-11-29, właściciel): repo przygotowane do publikacji: domyślnie po angielsku, z pełnymi wersjami polskimi,

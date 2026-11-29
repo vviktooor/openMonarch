@@ -51,5 +51,5 @@ the user's files were copied on 2026-11-28).
 
 1. Confirm the `vm.*` settings from R-14 survive a reboot and a large copy.
 2. Check the nightly hypervisor backup (R-13).
-3. Samba was configured by hand (backup `smb.conf.orig`); move the configuration to an Ansible role `nas_samba` in the owner's home lab repository.
+3. Samba was configured by hand (backup `smb.conf.orig`); optionally move it to the owner's configuration management.
 4. Swap `/dev/sda23` (2 GiB) enabled in `/etc/fstab` by UUID.

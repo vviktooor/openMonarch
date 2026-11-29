@@ -167,10 +167,10 @@ Format wpisu: data · krok · co zrobiono · wynik · status · dowód.
 - Plan: `docs/pl/debian-nas-plan.md`. Status: NOT VERIFIED (sam dokument).
 - TrueNAS odpada (tylko x86-64). Kierunek: Debian 13 arm64 + kernel Fireblossom `r7` w slocie B,
   start z USB z obrazu alpine-builder, próba generalna na dysku zapasowym.
-- Ustalenie z home labu właściciela: ten NAS jest magazynem kopii hypervisora (ok. 1,1 TB,
-  w tym jedyne archiwa dwóch usuniętych VM). Czy to ten egzemplarz: do potwierdzenia. Bramka G0 (kopia danych)
+- Ustalenie: ten NAS trzyma kopie innej maszyny w sieci właściciela, część z nich jedyne.
+  Czy to ten egzemplarz: do potwierdzenia. Bramka G0 (kopia danych)
   przed każdym zapisem na oryginalny dysk.
-- Decyzja D-008: Debian + Samba z Ansible (repo home labu właściciela), bez OMV na start.
+- Decyzja D-008: Debian + zwykła Samba, bez OMV na start.
 
 ## 2026-11-28 · Etap 5 · Konsola UART pod hasłem + analiza drogi SSH przez USB
 

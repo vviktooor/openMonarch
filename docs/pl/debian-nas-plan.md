@@ -10,17 +10,17 @@ wykonano na oryginalnym dysku; wyniki w `logs/2026-11-29/01-usb-rescue-and-debia
 
 ## 1. Cel i decyzje
 
-- Cel: aktualny Debian (arm64) na oryginalnej płycie i oryginalnym dysku, w roli NAS zgodnego z home labem
-  właściciela, bez zakładania użytkowników i udziałów od zera.
+- Cel: aktualny Debian (arm64) na oryginalnej płycie i oryginalnym dysku, przejmujący rolę starego NAS-a
+  w sieci właściciela, z tym samym adresem i udziałem.
 - **TrueNAS odpada**: wspiera tylko x86-64, a tu jest ARM64 (Realtek RTD1295).
 - System bazowy: **Debian 13 (trixie) arm64** + jądro **Fireblossom `6.18.40-r7`** (jedyny aktualny port
   na jednozatokowy MCH, testowany na 1 egzemplarzu; jego autor potwierdza na swoim egzemplarzu m.in.
   Ethernet 1 Gb/s, USB 3.0, Docker, OpenMediaVault, watchdog).
 - Warstwa NAS: **wybrano A** (decyzja D-008, 2026-11-28):
-  - A (rekomendacja): Samba konfigurowana rolą Ansible w repo home labu właściciela. Pasuje do zasady „repo jest
-    źródłem prawdy”, lżejsza przy 1 GB RAM.
+  - A (rekomendacja): zwykła Samba, konfigurowana ręcznie albo narzędziem do zarządzania konfiguracją
+    właściciela. Lżejsza przy 1 GB RAM.
   - B: OpenMediaVault 8 (wspiera Debian 13 arm64). Panel WWW, ale OMV trzyma ustawienia we własnej bazie
-    (`config.xml`) i sam generuje `smb.conf`, więc Ansible może je tylko wpisywać przez `omv-rpc`.
+    (`config.xml`) i sam generuje `smb.conf`, więc zewnętrzne narzędzia mogą je tylko wpisywać przez `omv-rpc`.
   - C: A teraz, B jako osobny, późniejszy krok.
 
 ## 2. Co wiemy (z tego egzemplarza)
@@ -34,19 +34,12 @@ wykonano na oryginalnym dysku; wyniki w `logs/2026-11-29/01-usb-rescue-and-debia
 | F-5 | System WD szuka `sshd` na pendrive, gdy „root privilege” jest włączone | PASS (komunikat), warunki NOT VERIFIED | O-09 |
 | F-6 | Konsola UART: `Please press Enter to activate this console` | PASS (komunikat), dostęp NOT VERIFIED | O-10 |
 
-## 3. Powiązanie z home labem właściciela (krytyczne)
+## 3. Dotychczasowa rola NAS-a (krytyczne)
 
-Repo home labu właściciela opisuje ten WD My Cloud Home jako magazyn kopii hypervisora:
+Przed zmianą ten NAS był miejscem kopii innej maszyny w sieci właściciela, więc dane na dysku traktujemy jako
+krytyczne. Każdy zapis na oryginalny dysk wymaga najpierw bramki G0 (rozdz. 5). Dopóki NAS jest wyłączony,
+zadania zapisujące na niego kończą się błędem.
 
-- Magazyn CIFS wskazujący na jeden udział z podkatalogiem na kopie i osobnym użytkownikiem
-  (hasło tylko na hypervisorze, nigdy w repozytorium).
-- Codzienne zadanie kopii o północy, retencja 7/4/3; ok. 1,1 TB zajęte.
-- Na NAS leżą **jedyne kopie dwóch usuniętych VM**.
-- W inwentarzu Ansible host NAS jest oznaczony jako niezarządzany.
-
-Wniosek: **jeśli to ten sam egzemplarz** (do potwierdzenia przez właściciela), dane na dysku nie są
-„niekrytyczne”. Każdy zapis na oryginalny dysk wymaga najpierw bramki G0 (rozdz. 5).
-Dopóki NAS jest odłączony od sieci, nocny backup kończy się błędem.
 
 Hipoteza (NOT VERIFIED): My Cloud Home przechowuje pliki użytkownika w bazie `restsdk` pod
 zakodowanymi nazwami, więc „zostawienie `sda24` i zamontowanie go w Debianie” nie da czytelnych plików.
@@ -71,38 +64,27 @@ Każda bramka (G) to warunek przejścia. Zapis na dysk lub SPI zawsze wymaga oso
 
 | Krok | Co | Zapis? | Bramka / dowód |
 |---|---|---|---|
-| **G0** | Kopia danych home labu (ok. 1,1 TB) z udziału NAS na inny nośnik (system WD jeszcze działa), weryfikacja `zstd -t` archiwów i porównanie rozmiarów; wstrzymanie zadania kopii na czas prac | nie na NAS | lista plików + wynik `zstd -t` w `logs/`; zgoda właściciela |
+| **G0** | Kopia danych z udziału NAS na inny nośnik (system WD jeszcze działa), weryfikacja `zstd -t` archiwów i porównanie rozmiarów; wstrzymanie zadań zapisujących na NAS na czas prac | nie na NAS | lista plików + wynik `zstd -t` w `logs/`; zgoda właściciela |
 | 7.1 | Kopia „systemowa” oryginalnego dysku: partycje 1–23 (FW_TABLE, CONFIG, sloty A/B/GOLD, ~kilka GB) obrazem z PC, dysk podłączony **tylko do odczytu** | nie | SHA-256 w `dumps/SHA256SUMS` (obrazy poza gitem) |
 | 7.2 | Build obrazu USB z alpine-builder **u nas** (analiza skryptów przed uruchomieniem, porównanie z ich binariami) | nie | log buildu, sumy |
 | 8.1 | Pierwszy start z USB na **dysku zapasowym 320 GB** (już ma GPT od U-Boota): RESET przy włączaniu, UART tylko odbiór | możliwy zapis na dysk zapasowy i env SPI (F-4) | log UART; po teście 3× odczyt SPI i porównanie |
 | 8.2 | Próba generalna na dysku zapasowym: Debian 13 rootfs (debootstrap arm64, budowany na PC) + kernel `r7` w slot B; przełączenie slotu; powrót do A | tak, tylko dysk zapasowy | Debian wstaje, SSH, sieć, Samba; powrót do A działa |
 | 8.3 | Walidacja na dysku zapasowym: 72 h pracy, temperatury, watchdog, transfer SMB, restart po zaniku prądu | nie | raport w `logs/` |
 | 9.1 | Oryginalny dysk: tylko po G0 i 8.3. Instalacja tak jak w 8.2 (slot B + rootfs), A i GOLD nietknięte | **tak, destrukcyjne** | osobna zgoda; log UART |
-| 9.2 | Konfiguracja z repo home labu (rozdz. 6), przywrócenie danych z kopii G0 | tak (dane) | magazyn hypervisora widzi NAS jako aktywny; testowa kopia jednej VM |
+| 9.2 | Konfiguracja jak w rozdz. 6, przywrócenie danych z kopii G0 | tak (dane) | klienci widzą udział; testowa kopia działa |
 
-## 6. Zgodność z home labem: wdrożenie z repo
+## 6. Odtworzenie ustawień starego NAS-a
 
-Zasada: NAS po zmianie wygląda dla hypervisora **identycznie**, więc konfiguracja magazynu się nie zmienia.
+Zasada: po zmianie NAS wygląda dla klientów tak samo, więc ich konfiguracja się nie zmienia.
 
-| Element | Wartość | Jak odtworzyć |
-|---|---|---|
-| Adres | dotychczasowy stały adres NAS w LAN | rezerwacja DHCP na routerze po MAC (MAC z env SPI `ethaddr`, czy kernel `r7` go używa: NOT VERIFIED) albo adres statyczny |
-| Udział | dotychczasowa nazwa udziału z podkatalogiem na kopie | rola Ansible `nas_samba` |
-| Użytkownik | dotychczasowy użytkownik udziału | konto systemowe bez powłoki + `smbpasswd`; hasło z pliku sekretów poza repo (to samo co na hypervisorze) |
-| Strefa czasowa, aktualizacje | strefa właściciela, rola `updates` | istniejące role `base` i `updates` |
-| Monitoring | monitor dostępności | monitor TCP 445 + ping |
+| Element | Jak odtworzyć |
+|---|---|
+| Adres | rezerwacja DHCP na routerze po MAC albo adres statyczny |
+| Udział i użytkownik | udział Samby o dawnej nazwie; konto systemowe bez powłoki + `smbpasswd`, hasło poza repozytorium |
+| Czas i aktualizacje | NTP (`systemd-timesyncd`), regularne aktualizacje `apt` |
 
-Zmiany w repo home labu (osobny PR, dopiero po 8.3):
+Kroki: [instrukcja użytkownika](user-guide.md).
 
-1. Inwentarz: host NAS z „niezarządzany” do grupy `nas_hosts`, `os: Debian 13`, `ansible_user: ansible`.
-2. Rola `base`: dopuścić Debian 13 dla `nas_hosts` (dziś asercja wymaga 12).
-3. Nowa rola `nas_samba`: pakiet `samba`, szablon `smb.conf` (tylko SMB3, bez gościa, jeden udział),
-   konto udziału, katalog danych na `sda24` (po formatowaniu w 9.1).
-4. `site.yml`: nowy play „Host NAS” z tą samą strażą `--check`.
-5. Inwentarz usług i runbook awaryjny: karta NAS i procedura odtworzenia.
-
-Wdrożenie: najpierw `ansible-playbook … --check --diff`, potem zapis z `-e homelab_allow_apply=true`
-wyłącznie za zgodą właściciela (zasada repo home labu).
 
 ## 7. Ryzyka i powrót
 
@@ -113,15 +95,15 @@ wyłącznie za zgodą właściciela (zasada repo home labu).
 | Zły zestaw kernel/DTB/`fw_table` | slot B nie wstaje | pakiet `r7` jako nierozłączny zestaw; kopia partycji slotu B (7.1) | `bootConfig`/`nbr` na A, przywrócenie partycji B |
 | Brak `poweroff` w kernelu 6.18 | wyłączenie = odcięcie prądu | `sync` + `halt`, potem wtyczka; rozważyć UPS | — |
 | 1 GB RAM | OMV + Docker mogą się dusić | wariant A, swap na dysku, limity kontenerów | wyłączenie usług |
-| Utrata danych home labu | brak archiwów VM i kopii dziennych | G0 przed 9.1 | przywrócenie z kopii G0 |
+| Utrata danych NAS | brak kopii i plików | G0 przed 9.1 | przywrócenie z kopii G0 |
 | Uszkodzenie SPI | brak startu | brak zapisów do SPI w tym planie | zapis kopii z `dumps/` przez CH341A (klips na kostce SPI) |
 
 ## 8. Wymagane zgody
 
-1. G0: wstrzymanie zadania kopii i kopia danych z NAS.
+1. G0: wstrzymanie zadań zapisujących na NAS i kopia danych z niego.
 2. 8.1–8.2: zapis na dysk zapasowy (i możliwy zapis env do SPI przez U-Boot).
 3. 9.1: instalacja na oryginalnym dysku (destrukcyjne).
-4. 9.2: zapis Ansible na hoście NAS i zmiana rezerwacji DHCP.
+4. 9.2: konfiguracja NAS-a i zmiana rezerwacji DHCP.
 
 ## 9. Źródła
 
@@ -129,4 +111,3 @@ wyłącznie za zgodą właściciela (zasada repo home labu).
 - dominicusin/alpine-wdmch-builder, README (klon do odczytu 2026-11-28).
 - `docs/pl/research/sources-2026-11-22.md` (analiza pozostałych projektów).
 - OpenMediaVault 8 dla amd64 i arm64: https://www.cnx-software.com/2025/12/26/openmediavault-8-omv8-synchrony-released-for-64-bit-x86-amd64-and-arm-arm64-platforms-only/
-- Prywatne repo home labu właściciela (konfiguracja magazynu, inwentarz, polityka kopii).

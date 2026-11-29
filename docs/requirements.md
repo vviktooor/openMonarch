@@ -20,7 +20,7 @@ then run a current Linux (Debian, Samba, SSH, light containers) on the original 
 - D-006 (2026-11-22, owner): repository name `openmonarch` (now `openMonarch`); publication possible later,
   hence no binaries in git history.
 - D-007 (2026-11-22, owner): UART through a dedicated 3.3 V USB-UART adapter instead of a CH341A with a diode/resistor.
-- D-008 (2026-11-28, owner): after the Debian install the NAS = Debian + Samba configured by Ansible (no OpenMediaVault at first).
+- D-008 (2026-11-28, owner): after the Debian install the NAS = Debian + plain Samba (no OpenMediaVault at first).
 - D-009 (2026-11-29, owner): install Debian 13 + the Fireblossom kernel in slot B directly on the original 4 TB disk
   (no rehearsal on a spare disk), after a read-only copy of partitions 1–23.
 - D-010 (2026-11-29, owner): the repository is prepared for publication: English by default with full Polish versions,
